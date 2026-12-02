@@ -957,7 +957,7 @@ html_content = """<!DOCTYPE html>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="edu2_date">Mar 2017 — Nov 2017</div>
-                    <div class="timeline-title" data-i18n="edu2_title">Gestión Comercial y Marketing Farmacéutico</div>
+                    <div class="timeline-title" data-i18n="edu2_title">Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico</div>
                     <div class="timeline-subtitle">
                         <span>Universidad Católica del Uruguay (UCU)</span>
                         <a href="certificates/diploma_ucu_visitador_medico.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-i18n="cert_view_diploma">📄 Ver diploma oficial</a>
@@ -1089,7 +1089,7 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Farmacovigilancia",
                 section_edu: "Educación y Formación",
                 edu1_date: "2024 — En curso", edu1_title: "Ciencia de Datos Aplicada",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Gestión Comercial y Marketing Farmacéutico",
+                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico",
                 edu3_date: "2012 — 2017", edu3_title: "Estudios de Medicina en formación", 
                 section_lang: "Idiomas", lang_es: "Español", lang_es_lvl: "Nativo", lang_en: "Inglés", lang_en_lvl: "Fluido / Profesional", lang_de: "Alemán", lang_de_lvl: "Básico (A1-A2) en formación",
                 cert_view: "📄 Ver certificado", cert_view_diploma: "📄 Ver diploma oficial",
@@ -1147,7 +1147,7 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Pharmacovigilance",
                 section_edu: "Education & Background",
                 edu1_date: "2024 — In progress", edu1_title: "Applied Data Science",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Commercial Management & Pharma Marketing",
+                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Professional Medical Representative – Commercial Management & Pharma Marketing",
                 edu3_date: "2012 — 2017", edu3_title: "Medical Studies (In progress / Coursework)", 
                 section_lang: "Languages", lang_es: "Spanish", lang_es_lvl: "Native", lang_en: "English", lang_en_lvl: "Fluent / Professional", lang_de: "German", lang_de_lvl: "Basic (A1-A2) in training",
                 cert_view: "📄 View certificate", cert_view_diploma: "📄 View official diploma",
@@ -1205,7 +1205,7 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Pharmakovigilanz",
                 section_edu: "Ausbildung",
                 edu1_date: "2024 — In Bearbeitung", edu1_title: "Applied Data Science",
-                edu2_date: "Mär 2017 — Nov 2017", edu2_title: "Handelsmanagement und Pharma-Marketing",
+                edu2_date: "Mär 2017 — Nov 2017", edu2_title: "Pharmareferentin – Handelsmanagement und Pharma-Marketing",
                 edu3_date: "2012 — 2017", edu3_title: "Medizinstudium (in Ausbildung)", 
                 section_lang: "Sprachen", lang_es: "Spanisch", lang_es_lvl: "Muttersprache", lang_en: "Englisch", lang_en_lvl: "Fließend / Professionell", lang_de: "Deutsch", lang_de_lvl: "Grundkenntnisse (A1-A2)",
                 cert_view: "📄 Zertifikat anzeigen", cert_view_diploma: "📄 Offizielles Diplom anzeigen",
@@ -1263,7 +1263,7 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Pharmacovigilance",
                 section_edu: "Éducation et Formation",
                 edu1_date: "2024 — En cours", edu1_title: "Applied Data Science",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Gestion Commerciale et Marketing Pharmaceutique",
+                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visiteuse Médicale Professionnelle – Gestion Commerciale et Marketing Pharmaceutique",
                 edu3_date: "2012 — 2017", edu3_title: "Études de médecine (en formation)", 
                 section_lang: "Langues", lang_es: "Espagnol", lang_es_lvl: "Maternel", lang_en: "Anglais", lang_en_lvl: "Courant / Professionnel", lang_de: "Allemand", lang_de_lvl: "Basique (A1-A2)",
                 cert_view: "📄 Voir le certificat", cert_view_diploma: "📄 Voir le diplôme officiel",
@@ -1321,7 +1321,7 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Farmacovigilanza",
                 section_edu: "Formazione",
                 edu1_date: "2024 — In corso", edu1_title: "Applied Data Science",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Gestione Commerciale e Marketing Farmaceutico",
+                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Informatore Medico Scientifico Professionale – Gestione Commerciale e Marketing Farmaceutico",
                 edu3_date: "2012 — 2017", edu3_title: "Studi di Medicina (in formazione)", 
                 section_lang: "Lingue", lang_es: "Spagnolo", lang_es_lvl: "Madrelingua", lang_en: "Inglese", lang_en_lvl: "Fluente / Professionale", lang_de: "Tedesco", lang_de_lvl: "Base (A1-A2)",
                 cert_view: "📄 Vedi certificato", cert_view_diploma: "📄 Vedi diploma ufficiale",
