@@ -760,7 +760,6 @@ html_content = """<!DOCTYPE html>
             <span class="pill">Python</span>
             <span class="pill">SQL</span>
             <span class="pill" data-i18n="pill_ml">Machine Learning</span>
-            <span class="pill" data-i18n="pill_pharma">Farmacovigilancia</span>
         </div>
 
         <div class="actions">
@@ -1042,7 +1041,7 @@ html_content = """<!DOCTYPE html>
                 skip_link: "Saltar al contenido",
                 nav_profile: "Perfil", nav_exp: "Experiencia", nav_edu: "Educación", nav_skills: "Habilidades", nav_projects: "Proyectos",
                 hero_title: "📊 Data Analyst / Junior Data Scientist",
-                pill_ml: "Machine Learning", pill_pharma: "Farmacovigilancia",
+                pill_ml: "Machine Learning",
                 btn_cv: "Descargar CV (PDF)", btn_contact: "Contactar",
                 metric_1: "Conocimiento del negocio (KAM) y datos regulatorios", 
                 metric_2: "Python & SQL para modelado, ETL y análisis", 
@@ -1100,7 +1099,7 @@ html_content = """<!DOCTYPE html>
                 skip_link: "Skip to content",
                 nav_profile: "Profile", nav_exp: "Experience", nav_edu: "Education", nav_skills: "Skills", nav_projects: "Projects",
                 hero_title: "📊 Data Analyst / Junior Data Scientist",
-                pill_ml: "Machine Learning", pill_pharma: "Pharmacovigilance",
+                pill_ml: "Machine Learning",
                 btn_cv: "Download CV (PDF)", btn_contact: "Contact",
                 metric_1: "Business acumen (KAM) and regulatory data", 
                 metric_2: "Python & SQL for modeling, ETL and analysis", 
@@ -1158,7 +1157,7 @@ html_content = """<!DOCTYPE html>
                 skip_link: "Zum Hauptinhalt springen",
                 nav_profile: "Profil", nav_exp: "Erfahrung", nav_edu: "Bildung", nav_skills: "Fähigkeiten", nav_projects: "Projekte",
                 hero_title: "📊 Data Analyst / Junior Data Scientist",
-                pill_ml: "Machine Learning", pill_pharma: "Pharmakovigilanz",
+                pill_ml: "Machine Learning",
                 btn_cv: "Lebenslauf (PDF) laden", btn_contact: "Kontakt",
                 metric_1: "Geschäftsverständnis (KAM) & regulatorische Daten", 
                 metric_2: "Python & SQL für Modellierung, ETL und Analyse", 
@@ -1216,7 +1215,7 @@ html_content = """<!DOCTYPE html>
                 skip_link: "Aller au contenu principal",
                 nav_profile: "Profil", nav_exp: "Expérience", nav_edu: "Éducation", nav_skills: "Compétences", nav_projects: "Projets",
                 hero_title: "📊 Data Analyst / Junior Data Scientist",
-                pill_ml: "Machine Learning", pill_pharma: "Pharmacovigilance",
+                pill_ml: "Machine Learning",
                 btn_cv: "Télécharger le CV", btn_contact: "Contacter",
                 metric_1: "Vision métier (KAM) et données réglementaires", 
                 metric_2: "Python & SQL pour modélisation, ETL et analyse", 
@@ -1274,7 +1273,7 @@ html_content = """<!DOCTYPE html>
                 skip_link: "Vai al contenuto principale",
                 nav_profile: "Profilo", nav_exp: "Esperienza", nav_edu: "Formazione", nav_skills: "Competenze", nav_projects: "Progetti",
                 hero_title: "📊 Data Analyst / Junior Data Scientist",
-                pill_ml: "Machine Learning", pill_pharma: "Farmacovigilanza",
+                pill_ml: "Machine Learning",
                 btn_cv: "Scarica CV (PDF)", btn_contact: "Contatto",
                 metric_1: "Visione aziendale (KAM) e dati normativi", 
                 metric_2: "Python & SQL per modellazione, ETL e analisi", 
