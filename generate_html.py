@@ -5,16 +5,16 @@ html_content = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst especializada en Python, SQL y Machine Learning aplicados a Healthcare & Pharma.">
+    <meta name="description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL y fundamentos de Machine Learning.">
     <!-- Open Graph -->
     <meta property="og:title" content="Ana Colina Arismendi - Data Analyst | Healthcare & Pharma">
-    <meta property="og:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst especializada en Python, SQL y Machine Learning aplicados a Healthcare & Pharma.">
+    <meta property="og:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL y fundamentos de Machine Learning.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="profile.jpg">
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ana Colina Arismendi - Data Analyst | Healthcare & Pharma">
-    <meta name="twitter:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst especializada en Python, SQL y Machine Learning aplicados a Healthcare & Pharma.">
+    <meta name="twitter:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL y fundamentos de Machine Learning.">
     <meta name="twitter:image" content="profile.jpg">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
     <title>Ana Colina Arismendi - Data Analyst | Healthcare & Pharma</title>
@@ -773,7 +773,7 @@ html_content = """<!DOCTYPE html>
             <div class="metric-icon">
                 <svg class="icon-blue" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
             </div>
-            <div class="metric-text" data-i18n="metric_1">Conocimiento del negocio (KAM) y datos regulatorios</div>
+            <div class="metric-text" data-i18n="metric_1">Conocimiento del negocio (KAM) y sector farmacéutico</div>
         </div>
         <div class="metric-card">
             <div class="metric-icon">
@@ -795,7 +795,7 @@ html_content = """<!DOCTYPE html>
             <h2 class="section-title" data-i18n="section_profile">Perfil Profesional</h2>
             <div class="profile-card">
                 <p data-i18n="profile_desc">
-                    Soy Data Analyst especializada en aplicar Python, SQL y Machine Learning al sector Healthcare & Pharma, transformando datos clínicos, regulatorios y comerciales en decisiones accionables, con manejo complementario de Power BI y Azure. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub) y curso el grado en Ciencia de Datos Aplicada (UOC). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de 10 neurólogos, seguimiento y farmacovigilancia de ~50 pacientes con Esclerosis Múltiple y sistemas CRM— me aporta rigor con datos sensibles, visión de negocio y comunicación efectiva con perfiles clínicos y técnicos. Te invito a explorar mis proyectos aplicados en salud o a contactarme para colaborar.
+                    Soy Data Analyst con foco en el sector Healthcare & Pharma. Utilizo Python, SQL y fundamentos de Machine Learning —junto con Power BI y Azure como herramientas complementarias— para transformar datos clínicos y comerciales en decisiones accionables. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de 10 neurólogos (incluidos 3 especialistas en Esclerosis Múltiple), brindando trato personalizado, seguimiento y farmacovigilancia a ~50 pacientes y trabajando con sistemas CRM— me aporta experiencia en el manejo responsable de datos sensibles, visión de negocio y comunicación clara con distintos equipos. ¿Buscas una Data Analyst con experiencia en el sector salud y farma? Te invito a explorar mis proyectos o a contactarme.
                 </p>
             </div>
         </section>
@@ -871,9 +871,9 @@ html_content = """<!DOCTYPE html>
                     <div class="timeline-subtitle">Laboratorios Pellier SRL</div>
                     <div class="timeline-content">
                         <ul>
-                            <li data-i18n="exp_bullet2"><strong>Seguimiento Clínico y Farmacovigilancia:</strong> Coordiné el seguimiento de ~50 pacientes con Esclerosis Múltiple en tratamiento con Blastoferon, recopilando y reportando rigurosamente datos de seguridad y adherencia bajo estándares regulatorios.</li>
-                            <li data-i18n="exp_bullet1"><strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de 10 neurólogos —incluidos 3 especialistas referentes en Esclerosis Múltiple— además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.</li>
-                            <li data-i18n="exp_bullet4"><strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento clínico.</li>
+                            <li data-i18n="exp_bullet2"><strong>Seguimiento Personalizado y Farmacovigilancia:</strong> Visitadora médica especializada en Esclerosis Múltiple: brindé trato personalizado y seguimiento continuo a ~50 pacientes en tratamiento con Blastoferon, recopilando y reportando datos de seguridad y adherencia en farmacovigilancia.</li>
+                            <li data-i18n="exp_bullet1"><strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de 10 neurólogos —incluidos 3 especialistas en Esclerosis Múltiple— además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.</li>
+                            <li data-i18n="exp_bullet4"><strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento.</li>
                         </ul>
                     </div>
                 </div>
@@ -903,7 +903,7 @@ html_content = """<!DOCTYPE html>
                     <ul class="skill-list">
                         <li class="skill-item" data-i18n="skill_pharma">Farmacovigilancia</li>
                         <li class="skill-item" data-i18n="skill_bio">Fármacos Biológicos</li>
-                        <li class="skill-item" data-i18n="skill_safety">Datos Regulatorios</li>
+                        <li class="skill-item" data-i18n="skill_safety">Seguimiento de Pacientes</li>
                     </ul>
                 </div>
                 <!-- Cluster 3 -->
@@ -934,7 +934,7 @@ html_content = """<!DOCTYPE html>
                         <span class="tech-tag" data-i18n="tag_safety">Farmacovigilancia</span>
                     </div>
                     <div class="project-desc" data-i18n="proj1_desc">
-                        Sistema de soporte a la decisión clínica y generación aumentada por recuperación (RAG) especializado en psicofarmacología basada en la evidencia. Integra 244 documentos clínicos consolidados (Jufe, Stahl, CANMAT) para consulta posológica, análisis de interacciones enzimáticas del citocromo P450 y alertas de seguridad con política de grounding estricto.
+                        Sistema de soporte a la decisión clínica y generación aumentada por recuperación (RAG) enfocado en psicofarmacología basada en la evidencia. Integra 244 documentos clínicos consolidados (Jufe, Stahl, CANMAT) para consulta posológica, análisis de interacciones enzimáticas del citocromo P450 y alertas de seguridad con política de grounding estricto.
                     </div>
                     <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: auto;">
                         <a href="https://appapppy-olzne8ryns9sw9j6dc6rbw.streamlit.app" target="_blank" rel="noopener noreferrer" class="project-link" style="background-color: var(--navy-dark); color: white; border-color: var(--navy-dark);">🚀 <span data-i18n="proj_demo">Ver aplicación</span></a>
@@ -1066,12 +1066,12 @@ html_content = """<!DOCTYPE html>
                 hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Descargar CV (PDF)", btn_contact: "Contactar",
-                metric_1: "Conocimiento del negocio (KAM) y datos regulatorios", 
+                metric_1: "Conocimiento del negocio (KAM) y sector farmacéutico", 
                 metric_2: "Python & SQL para modelado, ETL y análisis", 
                 metric_3: "Formación continua en IA y Machine Learning", 
 
                 section_profile: "Perfil Profesional",
-                profile_desc: "Soy Data Analyst especializada en aplicar Python, SQL y Machine Learning al sector Healthcare & Pharma, transformando datos clínicos, regulatorios y comerciales en decisiones accionables, con manejo complementario de Power BI y Azure. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub) y curso el grado en Ciencia de Datos Aplicada (UOC). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de 10 neurólogos, seguimiento y farmacovigilancia de ~50 pacientes con Esclerosis Múltiple y sistemas CRM— me aporta rigor con datos sensibles, visión de negocio y comunicación efectiva con perfiles clínicos y técnicos. Te invito a explorar mis proyectos aplicados en salud o a contactarme para colaborar.",
+                profile_desc: "Soy Data Analyst con foco en el sector Healthcare & Pharma. Utilizo Python, SQL y fundamentos de Machine Learning —junto con Power BI y Azure como herramientas complementarias— para transformar datos clínicos y comerciales en decisiones accionables. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de 10 neurólogos (incluidos 3 especialistas en Esclerosis Múltiple), brindando trato personalizado, seguimiento y farmacovigilancia a ~50 pacientes y trabajando con sistemas CRM— me aporta experiencia en el manejo responsable de datos sensibles, visión de negocio y comunicación clara con distintos equipos. ¿Buscas una Data Analyst con experiencia en el sector salud y farma? Te invito a explorar mis proyectos o a contactarme.",
                 section_exp: "Experiencia Laboral",
                 exp_date_uoc: "2024 — Presente",
                 exp_title_uoc: "Formación y Proyectos en Ciencia de Datos (autodidacta)",
@@ -1096,16 +1096,16 @@ html_content = """<!DOCTYPE html>
                 exp_pumarejo_bullet3: "<strong>Gestión Comunitaria y Recursos:</strong> Coordiné iniciativas de captación de fondos (crowdfunding) y articulación de redes de apoyo mutuo para dar respuesta a emergencias sociales y de acogida.",
                 cert_view_pumarejo: "📄 Ver acreditación",
                 exp_date: "Ene 2015 — Oct 2017", exp_title: "Visitadora Médica & Key Account Manager (KAM)",
-                exp_bullet1: "<strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de 10 neurólogos —incluidos 3 especialistas referentes en Esclerosis Múltiple— además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.",
-                exp_bullet2: "<strong>Seguimiento Clínico y Farmacovigilancia:</strong> Coordiné el seguimiento de ~50 pacientes con Esclerosis Múltiple en tratamiento con Blastoferon, recopilando y reportando rigurosamente datos de seguridad y adherencia bajo estándares regulatorios.",
-                exp_bullet4: "<strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento clínico.",
+                exp_bullet1: "<strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de 10 neurólogos —incluidos 3 especialistas en Esclerosis Múltiple— además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.",
+                exp_bullet2: "<strong>Seguimiento Personalizado y Farmacovigilancia:</strong> Visitadora médica especializada en Esclerosis Múltiple: brindé trato personalizado y seguimiento continuo a ~50 pacientes en tratamiento con Blastoferon, recopilando y reportando datos de seguridad y adherencia en farmacovigilancia.",
+                exp_bullet4: "<strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento.",
                 section_skills: "Habilidades por Dominio",
                 skill_group1: "Ciencia de Datos & Análisis", skill_analysis: "Análisis y Modelado de Datos", skill_api: "Consumo de APIs",
-                skill_group2: "Sector Farmacéutico", skill_pharma: "Farmacovigilancia", skill_bio: "Fármacos Biológicos", skill_safety: "Datos Regulatorios",
+                skill_group2: "Sector Farmacéutico", skill_pharma: "Farmacovigilancia", skill_bio: "Fármacos Biológicos", skill_safety: "Seguimiento de Pacientes",
                 skill_group3: "Estrategia & KAM", skill_crm: "Sistemas CRM", skill_plan: "Visión de Negocio", skill_risk: "Gestión de Riesgos",
                 section_projects: "Proyectos Data Science",
                 proj1_title: "Sofia — Asistente Clínico y RAG de Psicofarmacología",
-                proj1_desc: "Sistema de soporte a la decisión clínica y generación aumentada por recuperación (RAG) especializado en psicofarmacología basada en la evidencia. Integra 244 documentos clínicos consolidados (Jufe, Stahl, CANMAT) para consulta posológica, análisis de interacciones enzimáticas del citocromo P450 y alertas de seguridad con política de grounding estricto.",
+                proj1_desc: "Sistema de soporte a la decisión clínica y generación aumentada por recuperación (RAG) enfocado en psicofarmacología basada en la evidencia. Integra 244 documentos clínicos consolidados (Jufe, Stahl, CANMAT) para consulta posológica, análisis de interacciones enzimáticas del citocromo P450 y alertas de seguridad con política de grounding estricto.",
                 proj2_title: "Gas-to-HeatPump Advisor — Modelado Energético y ROI (Frankfurt)",
                 proj2_desc: "Aplicación interactiva multilingüe que modela el consumo de gas residencial en Frankfurt am Main mediante regresión lineal física con Grados-Día de Calefacción (estándar VDI 2067 y datos Open-Meteo/DWD). Cuantifica bandas de incertidumbre climática (P10–P90) y compara el coste acumulado a 15 años entre caldera de gas y sistema híbrido (bomba de calor + gas) bajo escenarios EU ETS-2.",
                 proj_demo: "Ver aplicación",
@@ -1127,12 +1127,12 @@ html_content = """<!DOCTYPE html>
                 hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Download CV (PDF)", btn_contact: "Contact",
-                metric_1: "Business acumen (KAM) and regulatory data", 
+                metric_1: "Business acumen (KAM) and pharmaceutical sector", 
                 metric_2: "Python & SQL for modeling, ETL and analysis", 
                 metric_3: "Continuous training in AI and Machine Learning", 
 
                 section_profile: "Professional Profile",
-                profile_desc: "I am a Data Analyst specializing in applying Python, SQL, and Machine Learning to the Healthcare & Pharma sector, turning clinical, regulatory, and commercial data into actionable insights, with additional hands-on familiarity with Power BI and Azure. I have completed a Data & AI Bootcamp (Upgrade hub) and am currently pursuing a BSc in Applied Data Science (UOC). My prior pharmaceutical experience—managing a portfolio of 10 neurologists, coordinating follow-up and pharmacovigilance for ~50 Multiple Sclerosis patients, and working with CRM systems—gives me clinical data rigor, business acumen, and clear communication with medical and technical teams. Explore my healthcare data projects below or get in touch to collaborate.",
+                profile_desc: "I am a Data Analyst focused on the Healthcare & Pharma sector. I use Python, SQL, and Machine Learning fundamentals—alongside Power BI and Azure as complementary tools—to turn clinical and commercial data into actionable decisions. I have completed a Data & AI Bootcamp (Upgrade hub). My prior pharmaceutical experience—managing a portfolio of 10 neurologists (including 3 Multiple Sclerosis specialists), providing personalized patient follow-up and pharmacovigilance for ~50 patients, and using CRM systems—gives me experience handling sensitive data responsibly, business acumen, and clear communication across teams. Looking for a Data Analyst with Healthcare & Pharma experience? Explore my projects below or get in touch.",
                 section_exp: "Work Experience",
                 exp_date_uoc: "2024 — Present",
                 exp_title_uoc: "Data Science Training and Projects (Self-taught)",
@@ -1158,15 +1158,15 @@ html_content = """<!DOCTYPE html>
                 cert_view_pumarejo: "📄 View accreditation",
                 exp_date: "Jan 2015 — Oct 2017", exp_title: "Medical Representative & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Managed a portfolio of 10 neurologists—including 3 Multiple Sclerosis specialists—alongside Pediatrics and Plastic Surgery accounts, leveraging CRM systems to track medical interactions and optimize prospecting.",
-                exp_bullet2: "<strong>Clinical Follow-up & Pharmacovigilance:</strong> Coordinated follow-up for ~50 Multiple Sclerosis patients treated with Blastoferon, rigorously collecting and reporting safety and adherence data under regulatory standards.",
+                exp_bullet2: "<strong>Personalized Follow-up & Pharmacovigilance:</strong> Medical representative specialized in Multiple Sclerosis: provided personalized care and ongoing follow-up to ~50 patients treated with Blastoferon, collecting and reporting safety and adherence data for pharmacovigilance.",
                 exp_bullet4: "<strong>Care Practice Optimization:</strong> Delivered medication kit training and analyzed qualitative feedback from patients and specialists to improve patient support protocols.",
                 section_skills: "Domain Skills",
                 skill_group1: "Data Science & Analysis", skill_analysis: "Data Analysis & Modeling", skill_api: "API Consumption",
-                skill_group2: "Pharmaceutical Sector", skill_pharma: "Pharmacovigilance", skill_bio: "Biological Drugs", skill_safety: "Regulatory Data",
+                skill_group2: "Pharmaceutical Sector", skill_pharma: "Pharmacovigilance", skill_bio: "Biological Drugs", skill_safety: "Patient Follow-up",
                 skill_group3: "Strategy & KAM", skill_crm: "CRM Systems", skill_plan: "Business Acumen", skill_risk: "Risk Management",
                 section_projects: "Data Science Projects",
                 proj1_title: "Sofia — Clinical Assistant & Psychopharmacology RAG",
-                proj1_desc: "Clinical Decision Support System (CDSS) and Retrieval-Augmented Generation (RAG) specialized in evidence-based psychopharmacology. Integrates 244 consolidated clinical documents (Jufe, Stahl, CANMAT) for dosing queries, cytochrome P450 enzyme interaction analysis, and safety alerts with strict grounding.",
+                proj1_desc: "Clinical Decision Support System (CDSS) and Retrieval-Augmented Generation (RAG) focused on evidence-based psychopharmacology. Integrates 244 consolidated clinical documents (Jufe, Stahl, CANMAT) for dosing queries, cytochrome P450 enzyme interaction analysis, and safety alerts with strict grounding.",
                 proj2_title: "Gas-to-HeatPump Advisor — Energy Modeling & ROI (Frankfurt)",
                 proj2_desc: "Multilingual interactive Streamlit app modeling residential natural gas consumption in Frankfurt am Main using physics-based Linear Regression with Heating Degree Days (VDI 2067 standard & Open-Meteo/DWD data). Quantifies climate uncertainty bands (P10–P90) and compares 15-year cumulative ROI between a gas boiler and a hybrid heat pump system under EU ETS-2 carbon price scenarios.",
                 proj_demo: "View live app",
@@ -1188,12 +1188,12 @@ html_content = """<!DOCTYPE html>
                 hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Lebenslauf (PDF) laden", btn_contact: "Kontakt",
-                metric_1: "Geschäftsverständnis (KAM) & regulatorische Daten", 
+                metric_1: "Geschäftsverständnis (KAM) & Pharmasektor", 
                 metric_2: "Python & SQL für Modellierung, ETL und Analyse", 
                 metric_3: "Kontinuierliche Weiterbildung in KI und ML", 
 
                 section_profile: "Berufsprofil",
-                profile_desc: "Ich bin Data Analystin mit Spezialisierung auf Python, SQL und Machine Learning im Bereich Healthcare & Pharma und verwandle klinische, regulatorische und kommerzielle Daten in fundierte Entscheidungen, ergänzt durch Anwendungskenntnisse in Power BI und Azure. Ich habe ein Data & AI Bootcamp (Upgrade hub) erfolgreich abgeschlossen und studiere derzeit Applied Data Science (UOC). Meine vorherige Erfahrung in der Pharmabranche – Betreuung eines Portfolios von 10 Neurologen, Nachverfolgung und Pharmakovigilanz für ca. 50 Patienten mit Multipler Sklerose sowie CRM-Analyse – verleiht mir hohe Datenqualität, Geschäftsverständnis und starke Kommunikation zwischen Medizin und Technik. Entdecken Sie meine Gesundheitsprojekte oder kontaktieren Sie mich gerne.",
+                profile_desc: "Ich bin Data Analystin mit Fokus auf den Bereich Healthcare & Pharma. Ich nutze Python, SQL und Grundlagen des Machine Learning – ergänzt durch Power BI und Azure – um klinische und kommerzielle Daten in fundierte Entscheidungen zu verwandeln. Ich habe ein Data & AI Bootcamp (Upgrade hub) erfolgreich abgeschlossen. Meine vorherige Erfahrung in der Pharmabranche – Betreuung eines Portfolios von 10 Neurologen (darunter 3 Spezialisten für Multiple Sklerose), persönliche Begleitung und Pharmakovigilanz für ca. 50 Patienten sowie CRM-Arbeit – verleiht mir Erfahrung im verantwortungsvollen Umgang mit sensiblen Daten, Geschäftsverständnis und klare Kommunikation im Team. Suchen Sie eine Data Analystin mit Erfahrung im Gesundheits- und Pharmasektor? Entdecken Sie meine Projekte oder kontaktieren Sie mich gerne.",
                 section_exp: "Berufserfahrung",
                 exp_date_uoc: "2024 — Heute",
                 exp_title_uoc: "Ausbildung und Projekte in Data Science (Autodidaktisch)",
@@ -1219,15 +1219,15 @@ html_content = """<!DOCTYPE html>
                 cert_view_pumarejo: "📄 Bescheinigung anzeigen",
                 exp_date: "Jan 2015 — Okt 2017", exp_title: "Pharmareferentin & Key Account Managerin (KAM)",
                 exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Betreute ein Portfolio von 10 Neurologen – darunter 3 Spezialisten für Multiple Sklerose – sowie Accounts in Pädiatrie und plastischer Chirurgie und nutzte CRM-Systeme zur Strukturierung medizinischer Kontakte und Optimierung der Akquise.",
-                exp_bullet2: "<strong>Klinisches Follow-up & Pharmakovigilanz:</strong> Koordinierte die Begleitung von ca. 50 Patienten mit Multipler Sklerose unter Blastoferon-Therapie und dokumentierte Sicherheits- und Adhärenzdaten streng nach regulatorischen Vorgaben.",
+                exp_bullet2: "<strong>Persönliche Patientenbegleitung & Pharmakovigilanz:</strong> Pharmareferentin spezialisiert auf Multiple Sklerose: bot persönliche Betreuung und laufendes Follow-up für ca. 50 Patienten unter Blastoferon-Therapie und dokumentierte Sicherheits- und Adhärenzdaten für die Pharmakovigilanz.",
                 exp_bullet4: "<strong>Praxisoptimierung:</strong> Führte Schulungen zur Anwendung des Medikamenten-Kits durch und analysierte qualitatives Feedback von Patienten und Fachärzten zur Verbesserung der Betreuungsprotokolle.",
                 section_skills: "Fähigkeiten",
                 skill_group1: "Data Science & Analyse", skill_analysis: "Datenanalyse & Modellierung", skill_api: "API-Nutzung",
-                skill_group2: "Pharmasektor", skill_pharma: "Pharmakovigilanz", skill_bio: "Biologische Arzneimittel", skill_safety: "Regulatorische Daten",
+                skill_group2: "Pharmasektor", skill_pharma: "Pharmakovigilanz", skill_bio: "Biologische Arzneimittel", skill_safety: "Patientenbegleitung",
                 skill_group3: "Strategie & KAM", skill_crm: "CRM-Systeme", skill_plan: "Geschäftsverständnis", skill_risk: "Risikomanagement",
                 section_projects: "Data Science Projekte",
                 proj1_title: "Sofia — Klinische Assistentin & Psychopharmakologie-RAG",
-                proj1_desc: "Klinisches Entscheidungsunterstützungssystem (CDSS) und Retrieval-Augmented Generation (RAG) für evidenzbasierte Psychopharmakologie. Integriert 244 konsolidierte klinische Dokumente (Jufe, Stahl, CANMAT) für Dosierungsabfragen, Analyse von Cytochrom-P450-Interaktionen und Sicherheitswarnungen mit striktem Grounding.",
+                proj1_desc: "Klinisches Entscheidungsunterstützungssystem (CDSS) und Retrieval-Augmented Generation (RAG) für evidenzbasierte Psychopharmakologie. Integriert 244 konsolidierte klinische Dokumente (Jufe, Stahl, CANMAT) für Dosierungsabfragen, Analyse von Cytochrom-P450-Interaktionen und Sicherheitswarnungen mit festem Grounding.",
                 proj2_title: "Gas-to-HeatPump Advisor — Energiemodellierung & ROI (Frankfurt)",
                 proj2_desc: "Mehrsprachige interaktive Streamlit-App zur physikalischen Modellierung des Erdgasverbrauchs in Frankfurt am Main mittels linearer Regression auf Basis von Heizgradtagen (VDI 2067 & Open-Meteo/DWD). Quantifiziert Klima-Unsicherheitsbänder (P10–P90) und vergleicht die 15-Jahres-Gesamtkosten zwischen Gasheizung und Hybridsystem (Wärmepumpe + Gas) unter EU-ETS-2-Szenarien.",
                 proj_demo: "Live-App ansehen",
@@ -1249,12 +1249,12 @@ html_content = """<!DOCTYPE html>
                 hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Télécharger le CV", btn_contact: "Contacter",
-                metric_1: "Vision métier (KAM) et données réglementaires", 
+                metric_1: "Vision métier (KAM) et secteur pharmaceutique", 
                 metric_2: "Python & SQL pour modélisation, ETL et analyse", 
                 metric_3: "Formation continue en IA et Machine Learning", 
 
                 section_profile: "Profil Professionnel",
-                profile_desc: "Je suis Data Analyst spécialisée dans l'application de Python, SQL et du Machine Learning au secteur Healthcare & Pharma, transformant les données cliniques, réglementaires et commerciales en décisions concrètes, avec une maîtrise complémentaire de Power BI et Azure. Diplômée d'un Bootcamp en Data & IA (Upgrade hub) et actuellement en licence de Data Science Appliquée (UOC), j'appuie mon profil technique sur une expérience concrète en pharmacie — gestion d'un portefeuille de 10 neurologues, suivi et pharmacovigilance d'environ 50 patients atteints de sclérose en plaques et pilotage CRM. Je vous invite à découvrir mes projets en santé ou à me contacter pour collaborer.",
+                profile_desc: "Je suis Data Analyst avec un focus sur le secteur Healthcare & Pharma. J'utilise Python, SQL et les fondamentaux du Machine Learning — ainsi que Power BI et Azure comme outils complémentaires — pour transformer les données cliniques et commerciales en décisions concrètes. Je suis diplômée d'un Bootcamp en Data & IA (Upgrade hub). Mon expérience en pharmacie — gestion d'un portefeuille de 10 neurologues (dont 3 spécialistes de la sclérose en plaques), accompagnement personnalisé, suivi et pharmacovigilance d'environ 50 patients et gestion CRM — m'apporte une expérience dans la gestion responsable des données sensibles, une vision métier et une communication claire avec différentes équipes. Vous recherchez une Data Analyst avec une expérience dans le secteur santé et pharma ? Découvrez mes projets ou contactez-moi.",
                 section_exp: "Expérience Professionnelle",
                 exp_date_uoc: "2024 — Présent",
                 exp_title_uoc: "Formation et Projets en Data Science (Autodidacte)",
@@ -1280,15 +1280,15 @@ html_content = """<!DOCTYPE html>
                 cert_view_pumarejo: "📄 Voir l'attestation",
                 exp_date: "Jan 2015 — Oct 2017", exp_title: "Visiteuse Médicale & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Gestion des Comptes Clés (KAM) & CRM :</strong> J'ai géré un portefeuille de 10 neurologues — dont 3 spécialistes de la sclérose en plaques — ainsi que des comptes en Pédiatrie et Chirurgie Plastique, en utilisant le CRM pour structurer les interactions médicales et optimiser la prospection.",
-                exp_bullet2: "<strong>Suivi Clinique & Pharmacovigilance :</strong> J'ai coordonné le suivi d'environ 50 patients atteints de sclérose en plaques sous Blastoferon, en collectant et déclarant rigoureusement les données de sécurité et d'observance selon les exigences réglementaires.",
-                exp_bullet4: "<strong>Optimisation des Pratiques :</strong> J'ai formé les patients à l'utilisation du kit de traitement et analysé les retours qualitatifs des patients et spécialistes afin d'améliorer les protocoles d'accompagnement clinique.",
+                exp_bullet2: "<strong>Suivi Personnalisé & Pharmacovigilance :</strong> Visiteuse médicale spécialisée en sclérose en plaques : j'ai assuré un accompagnement personnalisé et un suivi continu d'environ 50 patients sous Blastoferon, en collectant et déclarant les données de sécurité et d'observance en pharmacovigilance.",
+                exp_bullet4: "<strong>Optimisation des Pratiques :</strong> J'ai formé les patients à l'utilisation du kit de traitement et analysé les retours qualitatifs des patients et spécialistes afin d'améliorer les protocoles d'accompagnement.",
                 section_skills: "Compétences par Domaine",
                 skill_group1: "Data Science & Analyse", skill_analysis: "Analyse et Modélisation de Données", skill_api: "Consommation d'APIs",
-                skill_group2: "Secteur Pharmaceutique", skill_pharma: "Pharmacovigilance", skill_bio: "Médicaments Biologiques", skill_safety: "Données Réglementaires",
+                skill_group2: "Secteur Pharmaceutique", skill_pharma: "Pharmacovigilance", skill_bio: "Médicaments Biologiques", skill_safety: "Suivi des Patients",
                 skill_group3: "Stratégie & KAM", skill_crm: "Systèmes CRM", skill_plan: "Vision Métier", skill_risk: "Gestion des Risques",
                 section_projects: "Projets Data Science",
                 proj1_title: "Sofia — Assistante Clinique et RAG en Psychopharmacologie",
-                proj1_desc: "Système d'aide à la décision clinique (CDSS) et génération augmentée par récupération (RAG) spécialisé en psychopharmacologie factuelle. Intègre 244 documents cliniques consolidés (Jufe, Stahl, CANMAT) pour les posologies, l'analyse des interactions enzymatiques du cytochrome P450 et les alertes de sécurité sous ancrage strict.",
+                proj1_desc: "Système d'aide à la décision clinique (CDSS) et génération augmentée par récupération (RAG) dédié à la psychopharmacologie factuelle. Intègre 244 documents cliniques consolidés (Jufe, Stahl, CANMAT) pour les posologies, l'analyse des interactions enzymatiques du cytochrome P450 et les alertes de sécurité sous ancrage strict.",
                 proj2_title: "Gas-to-HeatPump Advisor — Modélisation Énergétique & ROI (Francfort)",
                 proj2_desc: "Application Streamlit interactive multilingue modélisant la consommation de gaz résidentiel à Francfort par régression linéaire physique basée sur les degrés-jours de chauffage (norme VDI 2067 et données Open-Meteo/DWD). Quantifie les bandes d'incertitude climatique (P10–P90) et compare le coût cumulé sur 15 ans entre chaudière gaz et système hybride (pompe à chaleur + gaz) selon les scénarios EU ETS-2.",
                 proj_demo: "Voir l'application",
@@ -1310,12 +1310,12 @@ html_content = """<!DOCTYPE html>
                 hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Scarica CV (PDF)", btn_contact: "Contatto",
-                metric_1: "Visione aziendale (KAM) e dati normativi", 
+                metric_1: "Visione aziendale (KAM) e settore farmaceutico", 
                 metric_2: "Python & SQL per modellazione, ETL e analisi", 
                 metric_3: "Formazione continua in IA e Machine Learning", 
 
                 section_profile: "Profilo Professionale",
-                profile_desc: "Sono una Data Analyst specializzata nell'applicazione di Python, SQL e Machine Learning al settore Healthcare & Pharma, trasformando dati clinici, normativi e commerciali in decisioni concrete, con conoscenze pratiche complementari di Power BI e Azure. Ho completato un Bootcamp in Data & AI (Upgrade hub) e frequento la laurea in Data Science Applicata (UOC). La mia precedente esperienza nel settore farmaceutico — gestione di un portafoglio di 10 neurologi, follow-up e farmacovigilanza di circa 50 pazienti con Sclerosi Multipla e gestione CRM — mi offre rigore sui dati sensibili, visione di business e comunicazione efficace tra ambito clinico e tecnico. Ti invito a esplorare i miei progetti o a contattarmi per collaborare.",
+                profile_desc: "Sono una Data Analyst con focus sul settore Healthcare & Pharma. Utilizzo Python, SQL e fondamenti di Machine Learning — insieme a Power BI e Azure come strumenti complementari — per trasformare dati clinici e commerciali in decisioni concrete. Ho completato un Bootcamp in Data & AI (Upgrade hub). La mia precedente esperienza nel settore farmaceutico — gestione di un portafoglio di 10 neurologi (tra cui 3 specialisti in Sclerosi Multipla), supporto personalizzato, follow-up e farmacovigilanza di circa 50 pazienti e gestione CRM — mi offre esperienza nella gestione responsabile di dati sensibili, visione di business e comunicazione chiara con diversi team. Cerchi una Data Analyst con esperienza nel settore salute e pharma? Ti invito a esplorare i miei progetti o a contattarmi.",
                 section_exp: "Esperienza Lavorativa",
                 exp_date_uoc: "2024 — Presente",
                 exp_title_uoc: "Formazione e Progetti in Data Science (Autodidatta)",
@@ -1341,15 +1341,15 @@ html_content = """<!DOCTYPE html>
                 cert_view_pumarejo: "📄 Vedi attestazione",
                 exp_date: "Gen 2015 — Ott 2017", exp_title: "Informatore Medico Scientifico & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Ho gestito un portafoglio di 10 neurologi — tra cui 3 specialisti in Sclerosi Multipla — oltre a conti in Pediatria e Chirurgia Plastica, utilizzando sistemi CRM per strutturare le interazioni mediche e ottimizzare la prospezione.",
-                exp_bullet2: "<strong>Follow-up Clinico & Farmacovigilanza:</strong> Ho coordinato il follow-up di circa 50 pazienti con Sclerosi Multipla in trattamento con Blastoferon, raccogliendo e segnalando rigorosamente dati di sicurezza e aderenza secondo gli standard normativi.",
-                exp_bullet4: "<strong>Ottimizzazione delle Pratiche:</strong> Ho svolto formazione sull'uso del kit terapeutico e analizzato il feedback qualitativo di pazienti e specialisti per migliorare i protocolli di supporto clinico.",
+                exp_bullet2: "<strong>Follow-up Personalizzato & Farmacovigilanza:</strong> Informatore medico scientifico specializzato in Sclerosi Multipla: ho offerto supporto personalizzato e follow-up continuo a circa 50 pazienti in trattamento con Blastoferon, raccogliendo e segnalando dati di sicurezza e aderenza per la farmacovigilanza.",
+                exp_bullet4: "<strong>Ottimizzazione delle Pratiche:</strong> Ho svolto formazione sull'uso del kit terapeutico e analizzato il feedback qualitativo di pazienti e specialisti per migliorare i protocolli di supporto.",
                 section_skills: "Competenze",
                 skill_group1: "Data Science & Analisi", skill_analysis: "Analisi e Modellazione Dati", skill_api: "Consumo di API",
-                skill_group2: "Settore Farmaceutico", skill_pharma: "Farmacovigilanza", skill_bio: "Farmaci Biologici", skill_safety: "Dati Normativi",
+                skill_group2: "Settore Farmaceutico", skill_pharma: "Farmacovigilanza", skill_bio: "Farmaci Biologici", skill_safety: "Follow-up Pazienti",
                 skill_group3: "Strategie & KAM", skill_crm: "Sistemi CRM", skill_plan: "Visione Aziendale", skill_risk: "Gestione del Rischio",
                 section_projects: "Progetti Data Science",
                 proj1_title: "Sofia — Assistente Clinico e RAG di Psicofarmacologia",
-                proj1_desc: "Sistema di supporto alle decisioni cliniche (CDSS) e generazione aumentata da recupero (RAG) specializzato in psicofarmacologia basata sulle evidenze. Integra 244 documenti clinici consolidati (Jufe, Stahl, CANMAT) per dosaggi, analisi delle interazioni enzimatiche del citocromo P450 e avvisi di sicurezza con grounding rigoroso.",
+                proj1_desc: "Sistema di supporto alle decisioni cliniche (CDSS) e generazione aumentata da recupero (RAG) focalizzato sulla psicofarmacologia basata sulle evidenze. Integra 244 documenti clinici consolidati (Jufe, Stahl, CANMAT) per dosaggi, analisi delle interazioni enzimatiche del citocromo P450 e avvisi di sicurezza con grounding stretto.",
                 proj2_title: "Gas-to-HeatPump Advisor — Modellazione Energetica e ROI (Francoforte)",
                 proj2_desc: "Applicazione interattiva multilingue in Streamlit che modella il consumo residenziale di gas a Francoforte mediante regressione lineare fisica basata sui gradi-giorno di riscaldamento (standard VDI 2067 e dati Open-Meteo/DWD). Quantifica le fasce di incertezza climatica (P10–P90) e confronta il costo cumulato a 15 anni tra caldaia a gas e sistema ibrido (pompa di calore + gas) in scenari EU ETS-2.",
                 proj_demo: "Vedi applicazione",
