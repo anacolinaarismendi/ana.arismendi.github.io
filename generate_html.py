@@ -5,19 +5,19 @@ html_content = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst / Junior Data Scientist.">
+    <meta name="description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst especializada en Python, SQL y Machine Learning aplicados a Healthcare & Pharma.">
     <!-- Open Graph -->
-    <meta property="og:title" content="Ana Colina Arismendi - Data Analyst">
-    <meta property="og:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst / Junior Data Scientist.">
+    <meta property="og:title" content="Ana Colina Arismendi - Data Analyst | Healthcare & Pharma">
+    <meta property="og:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst especializada en Python, SQL y Machine Learning aplicados a Healthcare & Pharma.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="profile.jpg">
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ana Colina Arismendi - Data Analyst">
-    <meta name="twitter:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst / Junior Data Scientist.">
+    <meta name="twitter:title" content="Ana Colina Arismendi - Data Analyst | Healthcare & Pharma">
+    <meta name="twitter:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst especializada en Python, SQL y Machine Learning aplicados a Healthcare & Pharma.">
     <meta name="twitter:image" content="profile.jpg">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
-    <title>Ana Colina Arismendi - Data Analyst</title>
+    <title>Ana Colina Arismendi - Data Analyst | Healthcare & Pharma</title>
     <style>
         :root {
             /* Colores principales (Azul corporativo claro) */
@@ -754,7 +754,7 @@ html_content = """<!DOCTYPE html>
     <header>
         <img src="profile.jpg" alt="Ana Colina Arismendi" class="avatar">
         <h1>Ana Colina Arismendi</h1>
-        <p class="hero-subtitle" data-i18n="hero_title">📊 Data Analyst / Junior Data Scientist</p>
+        <p class="hero-subtitle" data-i18n="hero_title">📊 Data Analyst · Healthcare & Pharma</p>
         
         <div class="pills mono">
             <span class="pill">Python</span>
@@ -795,7 +795,7 @@ html_content = """<!DOCTYPE html>
             <h2 class="section-title" data-i18n="section_profile">Perfil Profesional</h2>
             <div class="profile-card">
                 <p data-i18n="profile_desc">
-                    Data Analyst, especializada en Python, SQL, Power BI y Azure para el análisis y modelado de datos. Actualmente cursando el grado de Ciencia de Datos Aplicada (UOC) y Bootcamp en Data & IA para profundizar en Machine Learning e Inteligencia Artificial. La trayectoria previa en el sector farmacéutico —centrada en gestión de cuentas clave, farmacovigilancia y CRM— aporta una sólida visión de negocio y rigor analítico en el manejo de datos regulatorios complejos y fuertes habilidades interpersonales. Orientada a transformar la información en soluciones estratégicas.
+                    Soy Data Analyst especializada en aplicar Python, SQL y Machine Learning al sector Healthcare & Pharma, transformando datos clínicos, regulatorios y comerciales en decisiones accionables, con manejo complementario de Power BI y Azure. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub) y curso el grado en Ciencia de Datos Aplicada (UOC). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de 10 neurólogos, seguimiento y farmacovigilancia de ~50 pacientes con Esclerosis Múltiple y sistemas CRM— me aporta rigor con datos sensibles, visión de negocio y comunicación efectiva con perfiles clínicos y técnicos. Te invito a explorar mis proyectos aplicados en salud o a contactarme para colaborar.
                 </p>
             </div>
         </section>
@@ -867,13 +867,13 @@ html_content = """<!DOCTYPE html>
                 <!-- Laboratorios Pellier -->
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="exp_date">Ene 2015 — Oct 2017</div>
-                    <div class="timeline-title" data-i18n="exp_title">Visitadora Médica / KAM</div>
-                    <div class="timeline-subtitle">Laboratorios Pellier</div>
+                    <div class="timeline-title" data-i18n="exp_title">Visitadora Médica & Key Account Manager (KAM)</div>
+                    <div class="timeline-subtitle">Laboratorios Pellier SRL</div>
                     <div class="timeline-content">
                         <ul>
-                            <li data-i18n="exp_bullet1"><strong>Análisis y Gestión CRM:</strong> Administré la información de pacientes e interacciones médicas en sistemas CRM, utilizando los datos para optimizar la prospección y gestionar cuentas clave (Neurología, Pediatría y Cirugía Plástica).</li>
-                            <li data-i18n="exp_bullet2"><strong>Farmacovigilancia y Calidad de Datos:</strong> Recopilé y reporté rigurosamente datos de seguridad y seguimiento de pacientes con Esclerosis Múltiple, colaborando con neurólogos para asegurar la precisión de la información clínica.</li>
-                            <li data-i18n="exp_bullet4"><strong>Optimización de Prácticas:</strong> Participé en el diseño de nuevas prácticas de atención mediante el análisis de feedback cualitativo en el uso de kits de medicamentos, orientando las soluciones al usuario.</li>
+                            <li data-i18n="exp_bullet2"><strong>Seguimiento Clínico y Farmacovigilancia:</strong> Coordiné el seguimiento de ~50 pacientes con Esclerosis Múltiple en tratamiento con Blastoferon, recopilando y reportando rigurosamente datos de seguridad y adherencia bajo estándares regulatorios.</li>
+                            <li data-i18n="exp_bullet1"><strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de 10 neurólogos —incluidos 3 especialistas referentes en Esclerosis Múltiple— además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.</li>
+                            <li data-i18n="exp_bullet4"><strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento clínico.</li>
                         </ul>
                     </div>
                 </div>
@@ -889,15 +889,24 @@ html_content = """<!DOCTYPE html>
                     <div class="skill-cluster-title" data-i18n="skill_group1">Ciencia de Datos & Análisis</div>
                     <ul class="skill-list">
                         <li class="skill-item">Python & SQL</li>
-                        <li class="skill-item">Machine Learning</li>
+                        <li class="skill-item" data-i18n="skill_analysis">Análisis y Modelado de Datos</li>
+                        <li class="skill-item">Machine Learning & IA</li>
                         <li class="skill-item">Pandas & NumPy</li>
-                        <li class="skill-item">Streamlit</li>
-                        <li class="skill-item">Power BI</li>
-                        <li class="skill-item">Azure</li>
+                        <li class="skill-item">RAG / NLP & Streamlit</li>
+                        <li class="skill-item">Power BI & Azure</li>
                         <li class="skill-item" data-i18n="skill_api">Consumo de APIs</li>
                     </ul>
                 </div>
                 <!-- Cluster 2 -->
+                <div class="skill-cluster">
+                    <div class="skill-cluster-title" data-i18n="skill_group2">Sector Farmacéutico</div>
+                    <ul class="skill-list">
+                        <li class="skill-item" data-i18n="skill_pharma">Farmacovigilancia</li>
+                        <li class="skill-item" data-i18n="skill_bio">Fármacos Biológicos</li>
+                        <li class="skill-item" data-i18n="skill_safety">Datos Regulatorios</li>
+                    </ul>
+                </div>
+                <!-- Cluster 3 -->
                 <div class="skill-cluster">
                     <div class="skill-cluster-title" data-i18n="skill_group3">Estrategia & KAM</div>
                     <ul class="skill-list">
@@ -907,22 +916,13 @@ html_content = """<!DOCTYPE html>
                         <li class="skill-item" data-i18n="skill_risk">Gestión de Riesgos</li>
                     </ul>
                 </div>
-                <!-- Cluster 3 -->
-                <div class="skill-cluster">
-                    <div class="skill-cluster-title" data-i18n="skill_group2">Sector Farmacéutico</div>
-                    <ul class="skill-list">
-                        <li class="skill-item" data-i18n="skill_pharma">Farmacovigilancia</li>
-                        <li class="skill-item" data-i18n="skill_bio">Fármacos Biológicos</li>
-                        <li class="skill-item" data-i18n="skill_safety">Datos Regulatorios</li>
-                    </ul>
-                </div>
             </div>
         </section>
 
         <!-- Proyectos Data Science -->
         <section id="projects">
             <h2 class="section-title" data-i18n="section_projects">Proyectos Data Science</h2>
-            <div class="projects-grid" style="grid-template-columns: 1fr; max-width: 800px; margin: 0 auto;">
+            <div class="projects-grid">
                 
                 <div class="project-card">
                     <div class="project-title" data-i18n="proj1_title">Sofia — Asistente Clínico y RAG de Psicofarmacología</div>
@@ -942,6 +942,24 @@ html_content = """<!DOCTYPE html>
                     </div>
                 </div>
 
+                <div class="project-card">
+                    <div class="project-title" data-i18n="proj2_title">Gas-to-HeatPump Advisor — Modelado Energético y ROI (Frankfurt)</div>
+                    <div class="project-tech mono">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">Plotly</span>
+                        <span class="tech-tag">Open-Meteo API</span>
+                    </div>
+                    <div class="project-desc" data-i18n="proj2_desc">
+                        Aplicación interactiva multilingüe que modela el consumo de gas residencial en Frankfurt am Main mediante regresión lineal física con Grados-Día de Calefacción (estándar VDI 2067 y datos Open-Meteo/DWD). Cuantifica bandas de incertidumbre climática (P10–P90) y compara el coste acumulado a 15 años entre caldera de gas y sistema híbrido (bomba de calor + gas) bajo escenarios EU ETS-2.
+                    </div>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: auto;">
+                        <a href="https://gas-to-heatpump-advisor-hea.streamlit.app" target="_blank" rel="noopener noreferrer" class="project-link" style="background-color: var(--navy-dark); color: white; border-color: var(--navy-dark);">🚀 <span data-i18n="proj_demo">Ver aplicación</span></a>
+                        <a href="https://github.com/anacolinaarismendi/Gas-to-heatpump-advisor" target="_blank" rel="noopener noreferrer" class="project-link">🔗 <span data-i18n="proj_link">Ver repositorio</span></a>
+                    </div>
+                </div>
+
             </div>
         </section>
 
@@ -951,8 +969,13 @@ html_content = """<!DOCTYPE html>
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="edu1_date">2024 — En curso</div>
-                    <div class="timeline-title" data-i18n="edu1_title">Ciencia de Datos Aplicada</div>
+                    <div class="timeline-title" data-i18n="edu1_title">Grado en Ciencia de Datos Aplicada</div>
                     <div class="timeline-subtitle">Universitat Oberta de Catalunya (UOC)</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date" data-i18n="edu_bootcamp_date">Finalizado · Abr 2026</div>
+                    <div class="timeline-title" data-i18n="edu_bootcamp_title">Bootcamp en Data & IA</div>
+                    <div class="timeline-subtitle">Upgrade hub</div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="edu2_date">Mar 2017 — Nov 2017</div>
@@ -999,7 +1022,7 @@ html_content = """<!DOCTYPE html>
             <a href="mailto:acolinaarismendi@gmail.com" class="contact-btn">
                 ✉️ acolinaarismendi@gmail.com
             </a>
-            <a href="https://www.linkedin.com/in/ana-colina-arismendi-24a27715a/" target="_blank" class="contact-btn">
+            <a href="https://www.linkedin.com/in/anacolinaarismendi/" target="_blank" rel="noopener noreferrer" class="contact-btn">
                 💼 LinkedIn
             </a>
             <a href="https://github.com/anacolinaarismendi" target="_blank" class="contact-btn">
@@ -1037,10 +1060,10 @@ html_content = """<!DOCTYPE html>
 
         const dict = {
             es: {
-                doc_title: "Ana Colina Arismendi - Data Analyst",
+                doc_title: "Ana Colina Arismendi - Data Analyst | Healthcare & Pharma",
                 skip_link: "Saltar al contenido",
                 nav_profile: "Perfil", nav_exp: "Experiencia", nav_edu: "Educación", nav_skills: "Habilidades", nav_projects: "Proyectos",
-                hero_title: "📊 Data Analyst / Junior Data Scientist",
+                hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Descargar CV (PDF)", btn_contact: "Contactar",
                 metric_1: "Conocimiento del negocio (KAM) y datos regulatorios", 
@@ -1048,7 +1071,7 @@ html_content = """<!DOCTYPE html>
                 metric_3: "Formación continua en IA y Machine Learning", 
 
                 section_profile: "Perfil Profesional",
-                profile_desc: "Data Analyst, especializada en Python, SQL, Power BI y Azure para el análisis y modelado de datos. Actualmente cursando el grado de Ciencia de Datos Aplicada (UOC) y Bootcamp en Data & IA para profundizar en Machine Learning e Inteligencia Artificial. La trayectoria previa en el sector farmacéutico —centrada en gestión de cuentas clave, farmacovigilancia y CRM— aporta una sólida visión de negocio y rigor analítico en el manejo de datos regulatorios complejos y fuertes habilidades interpersonales. Orientada a transformar la información en soluciones estratégicas.",
+                profile_desc: "Soy Data Analyst especializada en aplicar Python, SQL y Machine Learning al sector Healthcare & Pharma, transformando datos clínicos, regulatorios y comerciales en decisiones accionables, con manejo complementario de Power BI y Azure. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub) y curso el grado en Ciencia de Datos Aplicada (UOC). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de 10 neurólogos, seguimiento y farmacovigilancia de ~50 pacientes con Esclerosis Múltiple y sistemas CRM— me aporta rigor con datos sensibles, visión de negocio y comunicación efectiva con perfiles clínicos y técnicos. Te invito a explorar mis proyectos aplicados en salud o a contactarme para colaborar.",
                 section_exp: "Experiencia Laboral",
                 exp_date_uoc: "2024 — Presente",
                 exp_title_uoc: "Formación y Proyectos en Ciencia de Datos (autodidacta)",
@@ -1072,22 +1095,25 @@ html_content = """<!DOCTYPE html>
                 exp_pumarejo_bullet2: "<strong>Dinamización y Talleres Formativos:</strong> Diseñé e impartí talleres socioeducativos sobre salud, autocuidado, derechos y prevención de la violencia, fomentando el empoderamiento personal.",
                 exp_pumarejo_bullet3: "<strong>Gestión Comunitaria y Recursos:</strong> Coordiné iniciativas de captación de fondos (crowdfunding) y articulación de redes de apoyo mutuo para dar respuesta a emergencias sociales y de acogida.",
                 cert_view_pumarejo: "📄 Ver acreditación",
-                exp_date: "Ene 2015 — Oct 2017", exp_title: "Visitadora Médica / KAM",
-                exp_bullet1: "<strong>Análisis y Gestión CRM:</strong> Administré la información de pacientes e interacciones médicas en sistemas CRM, utilizando los datos para optimizar la prospección y gestionar cuentas clave (Neurología, Pediatría y Cirugía Plástica).",
-                exp_bullet2: "<strong>Farmacovigilancia y Calidad de Datos:</strong> Recopilé y reporté rigurosamente datos de seguridad y seguimiento de pacientes con Esclerosis Múltiple, colaborando con neurólogos para asegurar la precisión de la información clínica.",
-                exp_bullet4: "<strong>Optimización de Prácticas:</strong> Participé en el diseño de nuevas prácticas de atención mediante el análisis de feedback cualitativo en el uso de kits de medicamentos, orientando las soluciones al usuario.",
+                exp_date: "Ene 2015 — Oct 2017", exp_title: "Visitadora Médica & Key Account Manager (KAM)",
+                exp_bullet1: "<strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de 10 neurólogos —incluidos 3 especialistas referentes en Esclerosis Múltiple— además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.",
+                exp_bullet2: "<strong>Seguimiento Clínico y Farmacovigilancia:</strong> Coordiné el seguimiento de ~50 pacientes con Esclerosis Múltiple en tratamiento con Blastoferon, recopilando y reportando rigurosamente datos de seguridad y adherencia bajo estándares regulatorios.",
+                exp_bullet4: "<strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento clínico.",
                 section_skills: "Habilidades por Dominio",
-                skill_group1: "Ciencia de Datos & Análisis", skill_api: "Consumo de APIs",
+                skill_group1: "Ciencia de Datos & Análisis", skill_analysis: "Análisis y Modelado de Datos", skill_api: "Consumo de APIs",
                 skill_group2: "Sector Farmacéutico", skill_pharma: "Farmacovigilancia", skill_bio: "Fármacos Biológicos", skill_safety: "Datos Regulatorios",
                 skill_group3: "Estrategia & KAM", skill_crm: "Sistemas CRM", skill_plan: "Visión de Negocio", skill_risk: "Gestión de Riesgos",
                 section_projects: "Proyectos Data Science",
                 proj1_title: "Sofia — Asistente Clínico y RAG de Psicofarmacología",
                 proj1_desc: "Sistema de soporte a la decisión clínica y generación aumentada por recuperación (RAG) especializado en psicofarmacología basada en la evidencia. Integra 244 documentos clínicos consolidados (Jufe, Stahl, CANMAT) para consulta posológica, análisis de interacciones enzimáticas del citocromo P450 y alertas de seguridad con política de grounding estricto.",
+                proj2_title: "Gas-to-HeatPump Advisor — Modelado Energético y ROI (Frankfurt)",
+                proj2_desc: "Aplicación interactiva multilingüe que modela el consumo de gas residencial en Frankfurt am Main mediante regresión lineal física con Grados-Día de Calefacción (estándar VDI 2067 y datos Open-Meteo/DWD). Cuantifica bandas de incertidumbre climática (P10–P90) y compara el coste acumulado a 15 años entre caldera de gas y sistema híbrido (bomba de calor + gas) bajo escenarios EU ETS-2.",
                 proj_demo: "Ver aplicación",
                 proj_link: "Ver repositorio",
                 tag_safety: "Farmacovigilancia",
                 section_edu: "Educación y Formación",
-                edu1_date: "2024 — En curso", edu1_title: "Ciencia de Datos Aplicada",
+                edu1_date: "2024 — En curso", edu1_title: "Grado en Ciencia de Datos Aplicada",
+                edu_bootcamp_date: "Finalizado · Abr 2026", edu_bootcamp_title: "Bootcamp en Data & IA",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico",
                 edu3_date: "2012 — 2017", edu3_title: "Estudios de Medicina en formación", 
                 section_lang: "Idiomas", lang_es: "Español", lang_es_lvl: "Nativo", lang_en: "Inglés", lang_en_lvl: "Fluido / Profesional", lang_de: "Alemán", lang_de_lvl: "Básico (A1-A2) en formación",
@@ -1095,10 +1121,10 @@ html_content = """<!DOCTYPE html>
                 footer_contact: "Contacto y Enlaces", footer_copy: "Todos los derechos reservados."
             },
             en: {
-                doc_title: "Ana Colina Arismendi - Data Analyst",
+                doc_title: "Ana Colina Arismendi - Data Analyst | Healthcare & Pharma",
                 skip_link: "Skip to content",
                 nav_profile: "Profile", nav_exp: "Experience", nav_edu: "Education", nav_skills: "Skills", nav_projects: "Projects",
-                hero_title: "📊 Data Analyst / Junior Data Scientist",
+                hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Download CV (PDF)", btn_contact: "Contact",
                 metric_1: "Business acumen (KAM) and regulatory data", 
@@ -1106,7 +1132,7 @@ html_content = """<!DOCTYPE html>
                 metric_3: "Continuous training in AI and Machine Learning", 
 
                 section_profile: "Professional Profile",
-                profile_desc: "Data Analyst specializing in Python, SQL, Power BI, and Azure for data analysis and modeling. Currently pursuing a bachelor's degree in Applied Data Science (UOC) and a Data & AI Bootcamp to deepen knowledge in Machine Learning and Artificial Intelligence. Previous experience in the pharmaceutical sector—focused on key account management, pharmacovigilance, and CRM—provides strong business acumen, analytical rigor in handling complex regulatory data, and strong interpersonal skills. Driven to transform information into strategic solutions.",
+                profile_desc: "I am a Data Analyst specializing in applying Python, SQL, and Machine Learning to the Healthcare & Pharma sector, turning clinical, regulatory, and commercial data into actionable insights, with additional hands-on familiarity with Power BI and Azure. I have completed a Data & AI Bootcamp (Upgrade hub) and am currently pursuing a BSc in Applied Data Science (UOC). My prior pharmaceutical experience—managing a portfolio of 10 neurologists, coordinating follow-up and pharmacovigilance for ~50 Multiple Sclerosis patients, and working with CRM systems—gives me clinical data rigor, business acumen, and clear communication with medical and technical teams. Explore my healthcare data projects below or get in touch to collaborate.",
                 section_exp: "Work Experience",
                 exp_date_uoc: "2024 — Present",
                 exp_title_uoc: "Data Science Training and Projects (Self-taught)",
@@ -1130,22 +1156,25 @@ html_content = """<!DOCTYPE html>
                 exp_pumarejo_bullet2: "<strong>Workshops & Educational Facilitation:</strong> Designed and led community workshops on health, self-care, human rights, and gender-based violence prevention to foster empowerment.",
                 exp_pumarejo_bullet3: "<strong>Community Management & Fundraising:</strong> Coordinated crowdfunding campaigns and grassroots support networks to address social emergencies and shelter needs.",
                 cert_view_pumarejo: "📄 View accreditation",
-                exp_date: "Jan 2015 — Oct 2017", exp_title: "Medical Representative / KAM",
-                exp_bullet1: "<strong>CRM Analysis and Management:</strong> Managed patient information and medical interactions in CRM systems, using data to optimize prospecting and manage key accounts (Neurology, Pediatrics, and Plastic Surgery).",
-                exp_bullet2: "<strong>Pharmacovigilance and Data Quality:</strong> Rigorously collected and reported safety and follow-up data for patients with Multiple Sclerosis, collaborating with neurologists to ensure clinical information accuracy.",
-                exp_bullet4: "<strong>Practice Optimization:</strong> Participated in designing new care practices by analyzing qualitative feedback on medication kit usage, orienting solutions to the user.",
+                exp_date: "Jan 2015 — Oct 2017", exp_title: "Medical Representative & Key Account Manager (KAM)",
+                exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Managed a portfolio of 10 neurologists—including 3 Multiple Sclerosis specialists—alongside Pediatrics and Plastic Surgery accounts, leveraging CRM systems to track medical interactions and optimize prospecting.",
+                exp_bullet2: "<strong>Clinical Follow-up & Pharmacovigilance:</strong> Coordinated follow-up for ~50 Multiple Sclerosis patients treated with Blastoferon, rigorously collecting and reporting safety and adherence data under regulatory standards.",
+                exp_bullet4: "<strong>Care Practice Optimization:</strong> Delivered medication kit training and analyzed qualitative feedback from patients and specialists to improve patient support protocols.",
                 section_skills: "Domain Skills",
-                skill_group1: "Data Science & Analysis", skill_api: "API Consumption",
+                skill_group1: "Data Science & Analysis", skill_analysis: "Data Analysis & Modeling", skill_api: "API Consumption",
                 skill_group2: "Pharmaceutical Sector", skill_pharma: "Pharmacovigilance", skill_bio: "Biological Drugs", skill_safety: "Regulatory Data",
                 skill_group3: "Strategy & KAM", skill_crm: "CRM Systems", skill_plan: "Business Acumen", skill_risk: "Risk Management",
                 section_projects: "Data Science Projects",
                 proj1_title: "Sofia — Clinical Assistant & Psychopharmacology RAG",
                 proj1_desc: "Clinical Decision Support System (CDSS) and Retrieval-Augmented Generation (RAG) specialized in evidence-based psychopharmacology. Integrates 244 consolidated clinical documents (Jufe, Stahl, CANMAT) for dosing queries, cytochrome P450 enzyme interaction analysis, and safety alerts with strict grounding.",
+                proj2_title: "Gas-to-HeatPump Advisor — Energy Modeling & ROI (Frankfurt)",
+                proj2_desc: "Multilingual interactive Streamlit app modeling residential natural gas consumption in Frankfurt am Main using physics-based Linear Regression with Heating Degree Days (VDI 2067 standard & Open-Meteo/DWD data). Quantifies climate uncertainty bands (P10–P90) and compares 15-year cumulative ROI between a gas boiler and a hybrid heat pump system under EU ETS-2 carbon price scenarios.",
                 proj_demo: "View live app",
                 proj_link: "View repository",
                 tag_safety: "Pharmacovigilance",
                 section_edu: "Education & Background",
-                edu1_date: "2024 — In progress", edu1_title: "Applied Data Science",
+                edu1_date: "2024 — In progress", edu1_title: "BSc in Applied Data Science",
+                edu_bootcamp_date: "Completed · Apr 2026", edu_bootcamp_title: "Data & AI Bootcamp",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Professional Medical Representative – Commercial Management & Pharma Marketing",
                 edu3_date: "2012 — 2017", edu3_title: "Medical Studies (In progress / Coursework)", 
                 section_lang: "Languages", lang_es: "Spanish", lang_es_lvl: "Native", lang_en: "English", lang_en_lvl: "Fluent / Professional", lang_de: "German", lang_de_lvl: "Basic (A1-A2) in training",
@@ -1153,10 +1182,10 @@ html_content = """<!DOCTYPE html>
                 footer_contact: "Contact & Links", footer_copy: "All rights reserved."
             },
             de: {
-                doc_title: "Ana Colina Arismendi - Data Analyst",
+                doc_title: "Ana Colina Arismendi - Data Analyst | Healthcare & Pharma",
                 skip_link: "Zum Hauptinhalt springen",
                 nav_profile: "Profil", nav_exp: "Erfahrung", nav_edu: "Bildung", nav_skills: "Fähigkeiten", nav_projects: "Projekte",
-                hero_title: "📊 Data Analyst / Junior Data Scientist",
+                hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Lebenslauf (PDF) laden", btn_contact: "Kontakt",
                 metric_1: "Geschäftsverständnis (KAM) & regulatorische Daten", 
@@ -1164,7 +1193,7 @@ html_content = """<!DOCTYPE html>
                 metric_3: "Kontinuierliche Weiterbildung in KI und ML", 
 
                 section_profile: "Berufsprofil",
-                profile_desc: "Data Analystin, spezialisiert auf Python, SQL, Power BI und Azure für Datenanalyse und Modellierung. Derzeit im Bachelorstudiengang Applied Data Science (UOC) und einem Data & AI Bootcamp zur Vertiefung der Kenntnisse in Machine Learning und Künstlicher Intelligenz. Die bisherige Erfahrung im Pharmasektor – mit Fokus auf Key Account Management, Pharmakovigilanz und CRM – bietet ein starkes Geschäftsverständnis, analytische Strenge im Umgang mit komplexen regulatorischen Daten und ausgeprägte zwischenmenschliche Fähigkeiten. Darauf ausgerichtet, Informationen in strategische Lösungen zu transformieren.",
+                profile_desc: "Ich bin Data Analystin mit Spezialisierung auf Python, SQL und Machine Learning im Bereich Healthcare & Pharma und verwandle klinische, regulatorische und kommerzielle Daten in fundierte Entscheidungen, ergänzt durch Anwendungskenntnisse in Power BI und Azure. Ich habe ein Data & AI Bootcamp (Upgrade hub) erfolgreich abgeschlossen und studiere derzeit Applied Data Science (UOC). Meine vorherige Erfahrung in der Pharmabranche – Betreuung eines Portfolios von 10 Neurologen, Nachverfolgung und Pharmakovigilanz für ca. 50 Patienten mit Multipler Sklerose sowie CRM-Analyse – verleiht mir hohe Datenqualität, Geschäftsverständnis und starke Kommunikation zwischen Medizin und Technik. Entdecken Sie meine Gesundheitsprojekte oder kontaktieren Sie mich gerne.",
                 section_exp: "Berufserfahrung",
                 exp_date_uoc: "2024 — Heute",
                 exp_title_uoc: "Ausbildung und Projekte in Data Science (Autodidaktisch)",
@@ -1188,22 +1217,25 @@ html_content = """<!DOCTYPE html>
                 exp_pumarejo_bullet2: "<strong>Workshops und Bildungsarbeit:</strong> Konzeption und Durchführung von Workshops zu Gesundheit, Selbstfürsorge, Rechten und Gewaltprävention zur Förderung der Selbstbestimmung.",
                 exp_pumarejo_bullet3: "<strong>Gemeinschaftsmanagement und Mittelbeschaffung:</strong> Koordination von Crowdfunding-Initiativen und Hilfsnetzwerken zur Bewältigung sozialer Notlagen.",
                 cert_view_pumarejo: "📄 Bescheinigung anzeigen",
-                exp_date: "Jan 2015 — Okt 2017", exp_title: "Pharmareferentin / KAM",
-                exp_bullet1: "<strong>CRM-Analyse und -Management:</strong> Verwaltete Patienteninformationen und medizinische Interaktionen in CRM-Systemen und nutzte Daten, um die Akquise zu optimieren und Großkunden (Neurologie, Pädiatrie und plastische Chirurgie) zu betreuen.",
-                exp_bullet2: "<strong>Pharmakovigilanz und Datenqualität:</strong> Sammelte und meldete strikt Sicherheits- und Follow-up-Daten für Patienten mit Multipler Sklerose in Zusammenarbeit mit Neurologen, um die Genauigkeit der klinischen Informationen sicherzustellen.",
-                exp_bullet4: "<strong>Praxisoptimierung:</strong> Wirkte an der Gestaltung neuer Betreuungspraktiken mit, indem qualitatives Feedback zur Nutzung von Medikamenten-Kits analysiert wurde, um anwenderorientierte Lösungen zu schaffen.",
+                exp_date: "Jan 2015 — Okt 2017", exp_title: "Pharmareferentin & Key Account Managerin (KAM)",
+                exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Betreute ein Portfolio von 10 Neurologen – darunter 3 Spezialisten für Multiple Sklerose – sowie Accounts in Pädiatrie und plastischer Chirurgie und nutzte CRM-Systeme zur Strukturierung medizinischer Kontakte und Optimierung der Akquise.",
+                exp_bullet2: "<strong>Klinisches Follow-up & Pharmakovigilanz:</strong> Koordinierte die Begleitung von ca. 50 Patienten mit Multipler Sklerose unter Blastoferon-Therapie und dokumentierte Sicherheits- und Adhärenzdaten streng nach regulatorischen Vorgaben.",
+                exp_bullet4: "<strong>Praxisoptimierung:</strong> Führte Schulungen zur Anwendung des Medikamenten-Kits durch und analysierte qualitatives Feedback von Patienten und Fachärzten zur Verbesserung der Betreuungsprotokolle.",
                 section_skills: "Fähigkeiten",
-                skill_group1: "Data Science & Analyse", skill_api: "API-Nutzung",
+                skill_group1: "Data Science & Analyse", skill_analysis: "Datenanalyse & Modellierung", skill_api: "API-Nutzung",
                 skill_group2: "Pharmasektor", skill_pharma: "Pharmakovigilanz", skill_bio: "Biologische Arzneimittel", skill_safety: "Regulatorische Daten",
                 skill_group3: "Strategie & KAM", skill_crm: "CRM-Systeme", skill_plan: "Geschäftsverständnis", skill_risk: "Risikomanagement",
                 section_projects: "Data Science Projekte",
                 proj1_title: "Sofia — Klinische Assistentin & Psychopharmakologie-RAG",
                 proj1_desc: "Klinisches Entscheidungsunterstützungssystem (CDSS) und Retrieval-Augmented Generation (RAG) für evidenzbasierte Psychopharmakologie. Integriert 244 konsolidierte klinische Dokumente (Jufe, Stahl, CANMAT) für Dosierungsabfragen, Analyse von Cytochrom-P450-Interaktionen und Sicherheitswarnungen mit striktem Grounding.",
+                proj2_title: "Gas-to-HeatPump Advisor — Energiemodellierung & ROI (Frankfurt)",
+                proj2_desc: "Mehrsprachige interaktive Streamlit-App zur physikalischen Modellierung des Erdgasverbrauchs in Frankfurt am Main mittels linearer Regression auf Basis von Heizgradtagen (VDI 2067 & Open-Meteo/DWD). Quantifiziert Klima-Unsicherheitsbänder (P10–P90) und vergleicht die 15-Jahres-Gesamtkosten zwischen Gasheizung und Hybridsystem (Wärmepumpe + Gas) unter EU-ETS-2-Szenarien.",
                 proj_demo: "Live-App ansehen",
                 proj_link: "Repo ansehen",
                 tag_safety: "Pharmakovigilanz",
                 section_edu: "Ausbildung",
-                edu1_date: "2024 — In Bearbeitung", edu1_title: "Applied Data Science",
+                edu1_date: "2024 — In Bearbeitung", edu1_title: "B.Sc. Applied Data Science",
+                edu_bootcamp_date: "Abgeschlossen · Apr 2026", edu_bootcamp_title: "Data & AI Bootcamp",
                 edu2_date: "Mär 2017 — Nov 2017", edu2_title: "Pharmareferentin – Handelsmanagement und Pharma-Marketing",
                 edu3_date: "2012 — 2017", edu3_title: "Medizinstudium (in Ausbildung)", 
                 section_lang: "Sprachen", lang_es: "Spanisch", lang_es_lvl: "Muttersprache", lang_en: "Englisch", lang_en_lvl: "Fließend / Professionell", lang_de: "Deutsch", lang_de_lvl: "Grundkenntnisse (A1-A2)",
@@ -1211,10 +1243,10 @@ html_content = """<!DOCTYPE html>
                 footer_contact: "Kontakt & Links", footer_copy: "Alle Rechte vorbehalten."
             },
             fr: {
-                doc_title: "Ana Colina Arismendi - Data Analyst",
+                doc_title: "Ana Colina Arismendi - Data Analyst | Healthcare & Pharma",
                 skip_link: "Aller au contenu principal",
                 nav_profile: "Profil", nav_exp: "Expérience", nav_edu: "Éducation", nav_skills: "Compétences", nav_projects: "Projets",
-                hero_title: "📊 Data Analyst / Junior Data Scientist",
+                hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Télécharger le CV", btn_contact: "Contacter",
                 metric_1: "Vision métier (KAM) et données réglementaires", 
@@ -1222,7 +1254,7 @@ html_content = """<!DOCTYPE html>
                 metric_3: "Formation continue en IA et Machine Learning", 
 
                 section_profile: "Profil Professionnel",
-                profile_desc: "Data Analyst, spécialisée en Python, SQL, Power BI et Azure pour l'analyse et la modélisation de données. Actuellement dans la licence de Data Science Appliquée (UOC) et un Bootcamp en Data & IA pour approfondir les connaissances en Machine Learning et Intelligence Artificielle. L'expérience préalable dans le secteur pharmaceutique — axée sur la gestion des comptes clés, la pharmacovigilance et le CRM — apporte une solide vision métier, une rigueur analytique dans le traitement de données réglementaires complexes et de fortes compétences interpersonnelles. Axée sur la transformation de l'information en solutions stratégiques.",
+                profile_desc: "Je suis Data Analyst spécialisée dans l'application de Python, SQL et du Machine Learning au secteur Healthcare & Pharma, transformant les données cliniques, réglementaires et commerciales en décisions concrètes, avec une maîtrise complémentaire de Power BI et Azure. Diplômée d'un Bootcamp en Data & IA (Upgrade hub) et actuellement en licence de Data Science Appliquée (UOC), j'appuie mon profil technique sur une expérience concrète en pharmacie — gestion d'un portefeuille de 10 neurologues, suivi et pharmacovigilance d'environ 50 patients atteints de sclérose en plaques et pilotage CRM. Je vous invite à découvrir mes projets en santé ou à me contacter pour collaborer.",
                 section_exp: "Expérience Professionnelle",
                 exp_date_uoc: "2024 — Présent",
                 exp_title_uoc: "Formation et Projets en Data Science (Autodidacte)",
@@ -1246,22 +1278,25 @@ html_content = """<!DOCTYPE html>
                 exp_pumarejo_bullet2: "<strong>Ateliers et Animation Socio-éducative :</strong> Conception et animation d'ateliers sur la santé, l'autonomie, les droits et la prévention des violences pour encourager l'émancipation.",
                 exp_pumarejo_bullet3: "<strong>Gestion Communautaire et Levée de Fonds :</strong> Coordination de collectes de fonds participatives (crowdfunding) et de réseaux de solidarité face aux urgences sociales.",
                 cert_view_pumarejo: "📄 Voir l'attestation",
-                exp_date: "Jan 2015 — Oct 2017", exp_title: "Visiteuse Médicale / KAM",
-                exp_bullet1: "<strong>Analyse et Gestion CRM :</strong> J'ai géré les informations des patients et les interactions médicales dans les systèmes CRM, utilisant les données pour optimiser la prospection et gérer les comptes clés (Neurologie, Pédiatrie et Chirurgie Plastique).",
-                exp_bullet2: "<strong>Pharmacovigilance et Qualité des Données :</strong> J'ai rigoureusement collecté et signalé les données de sécurité et de suivi des patients atteints de sclérose en plaques, en collaborant avec des neurologues pour assurer l'exactitude des informations cliniques.",
-                exp_bullet4: "<strong>Optimisation des Pratiques :</strong> J'ai participé à la conception de nouvelles pratiques de soins en analysant les retours qualitatifs sur l'utilisation des kits de médicaments, orientant les solutions vers l'utilisateur.",
+                exp_date: "Jan 2015 — Oct 2017", exp_title: "Visiteuse Médicale & Key Account Manager (KAM)",
+                exp_bullet1: "<strong>Gestion des Comptes Clés (KAM) & CRM :</strong> J'ai géré un portefeuille de 10 neurologues — dont 3 spécialistes de la sclérose en plaques — ainsi que des comptes en Pédiatrie et Chirurgie Plastique, en utilisant le CRM pour structurer les interactions médicales et optimiser la prospection.",
+                exp_bullet2: "<strong>Suivi Clinique & Pharmacovigilance :</strong> J'ai coordonné le suivi d'environ 50 patients atteints de sclérose en plaques sous Blastoferon, en collectant et déclarant rigoureusement les données de sécurité et d'observance selon les exigences réglementaires.",
+                exp_bullet4: "<strong>Optimisation des Pratiques :</strong> J'ai formé les patients à l'utilisation du kit de traitement et analysé les retours qualitatifs des patients et spécialistes afin d'améliorer les protocoles d'accompagnement clinique.",
                 section_skills: "Compétences par Domaine",
-                skill_group1: "Data Science & Analyse", skill_api: "Consommation d'APIs",
+                skill_group1: "Data Science & Analyse", skill_analysis: "Analyse et Modélisation de Données", skill_api: "Consommation d'APIs",
                 skill_group2: "Secteur Pharmaceutique", skill_pharma: "Pharmacovigilance", skill_bio: "Médicaments Biologiques", skill_safety: "Données Réglementaires",
                 skill_group3: "Stratégie & KAM", skill_crm: "Systèmes CRM", skill_plan: "Vision Métier", skill_risk: "Gestion des Risques",
                 section_projects: "Projets Data Science",
                 proj1_title: "Sofia — Assistante Clinique et RAG en Psychopharmacologie",
                 proj1_desc: "Système d'aide à la décision clinique (CDSS) et génération augmentée par récupération (RAG) spécialisé en psychopharmacologie factuelle. Intègre 244 documents cliniques consolidés (Jufe, Stahl, CANMAT) pour les posologies, l'analyse des interactions enzymatiques du cytochrome P450 et les alertes de sécurité sous ancrage strict.",
+                proj2_title: "Gas-to-HeatPump Advisor — Modélisation Énergétique & ROI (Francfort)",
+                proj2_desc: "Application Streamlit interactive multilingue modélisant la consommation de gaz résidentiel à Francfort par régression linéaire physique basée sur les degrés-jours de chauffage (norme VDI 2067 et données Open-Meteo/DWD). Quantifie les bandes d'incertitude climatique (P10–P90) et compare le coût cumulé sur 15 ans entre chaudière gaz et système hybride (pompe à chaleur + gaz) selon les scénarios EU ETS-2.",
                 proj_demo: "Voir l'application",
                 proj_link: "Voir le dépôt",
                 tag_safety: "Pharmacovigilance",
                 section_edu: "Éducation et Formation",
-                edu1_date: "2024 — En cours", edu1_title: "Applied Data Science",
+                edu1_date: "2024 — En cours", edu1_title: "Licence en Data Science Appliquée",
+                edu_bootcamp_date: "Terminé · Avr 2026", edu_bootcamp_title: "Bootcamp Data & IA",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visiteuse Médicale Professionnelle – Gestion Commerciale et Marketing Pharmaceutique",
                 edu3_date: "2012 — 2017", edu3_title: "Études de médecine (en formation)", 
                 section_lang: "Langues", lang_es: "Espagnol", lang_es_lvl: "Maternel", lang_en: "Anglais", lang_en_lvl: "Courant / Professionnel", lang_de: "Allemand", lang_de_lvl: "Basique (A1-A2)",
@@ -1269,10 +1304,10 @@ html_content = """<!DOCTYPE html>
                 footer_contact: "Contact & Liens", footer_copy: "Tous droits réservés."
             },
             it: {
-                doc_title: "Ana Colina Arismendi - Data Analyst",
+                doc_title: "Ana Colina Arismendi - Data Analyst | Healthcare & Pharma",
                 skip_link: "Vai al contenuto principale",
                 nav_profile: "Profilo", nav_exp: "Esperienza", nav_edu: "Formazione", nav_skills: "Competenze", nav_projects: "Progetti",
-                hero_title: "📊 Data Analyst / Junior Data Scientist",
+                hero_title: "📊 Data Analyst · Healthcare & Pharma",
                 pill_ml: "Machine Learning",
                 btn_cv: "Scarica CV (PDF)", btn_contact: "Contatto",
                 metric_1: "Visione aziendale (KAM) e dati normativi", 
@@ -1280,7 +1315,7 @@ html_content = """<!DOCTYPE html>
                 metric_3: "Formazione continua in IA e Machine Learning", 
 
                 section_profile: "Profilo Professionale",
-                profile_desc: "Data Analyst, specializzata in Python, SQL, Power BI e Azure per l'analisi e la modellazione dei dati. Attualmente iscritta al corso di laurea in Data Science Applicata (UOC) e a un Bootcamp in Data & AI per approfondire le conoscenze in Machine Learning e Intelligenza Artificiale. L'esperienza pregressa nel settore farmaceutico — focalizzata sulla gestione dei clienti chiave, farmacovigilanza e CRM — fornisce una solida visione aziendale, rigore analitico nella gestione di complessi dati normativi e spiccate capacità interpersonali. Orientata a trasformare le informazioni in soluzioni strategiche.",
+                profile_desc: "Sono una Data Analyst specializzata nell'applicazione di Python, SQL e Machine Learning al settore Healthcare & Pharma, trasformando dati clinici, normativi e commerciali in decisioni concrete, con conoscenze pratiche complementari di Power BI e Azure. Ho completato un Bootcamp in Data & AI (Upgrade hub) e frequento la laurea in Data Science Applicata (UOC). La mia precedente esperienza nel settore farmaceutico — gestione di un portafoglio di 10 neurologi, follow-up e farmacovigilanza di circa 50 pazienti con Sclerosi Multipla e gestione CRM — mi offre rigore sui dati sensibili, visione di business e comunicazione efficace tra ambito clinico e tecnico. Ti invito a esplorare i miei progetti o a contattarmi per collaborare.",
                 section_exp: "Esperienza Lavorativa",
                 exp_date_uoc: "2024 — Presente",
                 exp_title_uoc: "Formazione e Progetti in Data Science (Autodidatta)",
@@ -1304,22 +1339,25 @@ html_content = """<!DOCTYPE html>
                 exp_pumarejo_bullet2: "<strong>Workshop e Formazione:</strong> Progettazione e conduzione di laboratori su salute, cura di sé, diritti e prevenzione della violenza per promuovere l'empowerment.",
                 exp_pumarejo_bullet3: "<strong>Gestione Comunitaria e Raccolta Fondi:</strong> Coordinamento di campagne di crowdfunding e reti di solidarietà per rispondere a situazioni di emergenza sociale.",
                 cert_view_pumarejo: "📄 Vedi attestazione",
-                exp_date: "Gen 2015 — Ott 2017", exp_title: "Informatore Medico Scientifico / KAM",
-                exp_bullet1: "<strong>Analisi e Gestione CRM:</strong> Ho amministrato le informazioni dei pazienti e le interazioni mediche nei sistemi CRM, utilizzando i dati per ottimizzare la prospezione e gestire i key account (Neurologia, Pediatria e Chirurgia Plastica).",
-                exp_bullet2: "<strong>Farmacovigilanza e Qualità dei Dati:</strong> Ho raccolto e segnalato rigorosamente i dati di sicurezza e di follow-up per i pazienti con Sclerosi Multipla, collaborando con i neurologi per garantire l'accuratezza delle informazioni cliniche.",
-                exp_bullet4: "<strong>Ottimizzazione delle Pratiche:</strong> Ho partecipato alla progettazione di nuove pratiche di assistenza analizzando i feedback qualitativi sull'uso dei kit di farmaci, orientando le soluzioni all'utente.",
+                exp_date: "Gen 2015 — Ott 2017", exp_title: "Informatore Medico Scientifico & Key Account Manager (KAM)",
+                exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Ho gestito un portafoglio di 10 neurologi — tra cui 3 specialisti in Sclerosi Multipla — oltre a conti in Pediatria e Chirurgia Plastica, utilizzando sistemi CRM per strutturare le interazioni mediche e ottimizzare la prospezione.",
+                exp_bullet2: "<strong>Follow-up Clinico & Farmacovigilanza:</strong> Ho coordinato il follow-up di circa 50 pazienti con Sclerosi Multipla in trattamento con Blastoferon, raccogliendo e segnalando rigorosamente dati di sicurezza e aderenza secondo gli standard normativi.",
+                exp_bullet4: "<strong>Ottimizzazione delle Pratiche:</strong> Ho svolto formazione sull'uso del kit terapeutico e analizzato il feedback qualitativo di pazienti e specialisti per migliorare i protocolli di supporto clinico.",
                 section_skills: "Competenze",
-                skill_group1: "Data Science & Analisi", skill_api: "Consumo di API",
+                skill_group1: "Data Science & Analisi", skill_analysis: "Analisi e Modellazione Dati", skill_api: "Consumo di API",
                 skill_group2: "Settore Farmaceutico", skill_pharma: "Farmacovigilanza", skill_bio: "Farmaci Biologici", skill_safety: "Dati Normativi",
                 skill_group3: "Strategie & KAM", skill_crm: "Sistemi CRM", skill_plan: "Visione Aziendale", skill_risk: "Gestione del Rischio",
                 section_projects: "Progetti Data Science",
                 proj1_title: "Sofia — Assistente Clinico e RAG di Psicofarmacologia",
                 proj1_desc: "Sistema di supporto alle decisioni cliniche (CDSS) e generazione aumentata da recupero (RAG) specializzato in psicofarmacologia basata sulle evidenze. Integra 244 documenti clinici consolidati (Jufe, Stahl, CANMAT) per dosaggi, analisi delle interazioni enzimatiche del citocromo P450 e avvisi di sicurezza con grounding rigoroso.",
+                proj2_title: "Gas-to-HeatPump Advisor — Modellazione Energetica e ROI (Francoforte)",
+                proj2_desc: "Applicazione interattiva multilingue in Streamlit che modella il consumo residenziale di gas a Francoforte mediante regressione lineare fisica basata sui gradi-giorno di riscaldamento (standard VDI 2067 e dati Open-Meteo/DWD). Quantifica le fasce di incertezza climatica (P10–P90) e confronta il costo cumulato a 15 anni tra caldaia a gas e sistema ibrido (pompa di calore + gas) in scenari EU ETS-2.",
                 proj_demo: "Vedi applicazione",
                 proj_link: "Vedi repository",
                 tag_safety: "Farmacovigilanza",
                 section_edu: "Formazione",
-                edu1_date: "2024 — In corso", edu1_title: "Applied Data Science",
+                edu1_date: "2024 — In corso", edu1_title: "Laurea in Applied Data Science",
+                edu_bootcamp_date: "Completato · Apr 2026", edu_bootcamp_title: "Bootcamp Data & AI",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Informatore Medico Scientifico Professionale – Gestione Commerciale e Marketing Farmaceutico",
                 edu3_date: "2012 — 2017", edu3_title: "Studi di Medicina (in formazione)", 
                 section_lang: "Lingue", lang_es: "Spagnolo", lang_es_lvl: "Madrelingua", lang_en: "Inglese", lang_en_lvl: "Fluente / Professionale", lang_de: "Tedesco", lang_de_lvl: "Base (A1-A2)",
