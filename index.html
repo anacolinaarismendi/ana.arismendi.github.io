@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL y fundamentos de Machine Learning.">
+    <meta name="description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL, Machine Learning, Streamlit y Vercel.">
     <!-- Open Graph -->
     <meta property="og:title" content="Ana Colina Arismendi - Data Analyst">
-    <meta property="og:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL y fundamentos de Machine Learning.">
+    <meta property="og:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL, Machine Learning, Streamlit y Vercel.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="profile.jpg">
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ana Colina Arismendi - Data Analyst">
-    <meta name="twitter:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL y fundamentos de Machine Learning.">
+    <meta name="twitter:description" content="Portfolio y CV de Ana Colina Arismendi, Data Analyst con foco en Healthcare & Pharma. Python, SQL, Machine Learning, Streamlit y Vercel.">
     <meta name="twitter:image" content="profile.jpg">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
     <title>Ana Colina Arismendi - Data Analyst</title>
@@ -288,6 +288,12 @@
             border-color: var(--btn-accent);
         }
 
+        .pill-featured {
+            background-color: #fff5f8;
+            color: var(--btn-accent-hover);
+            border-color: var(--btn-accent);
+        }
+
         .actions {
             display: flex;
             gap: 1.5rem;
@@ -542,6 +548,15 @@
             font-size: 1.2rem;
         }
 
+        .skill-item.skill-featured {
+            color: var(--navy-dark);
+            background-color: rgba(178, 55, 94, 0.07);
+            border: 1px solid rgba(178, 55, 94, 0.25);
+            border-radius: 10px;
+            padding: 0.45rem 0.7rem;
+            margin: 0 -0.35rem;
+        }
+
         /* --- Proyectos --- */
         .projects-grid {
             display: grid;
@@ -551,7 +566,7 @@
 
         @media (min-width: 768px) {
             .projects-grid {
-                grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+                grid-template-columns: repeat(2, 1fr);
             }
         }
 
@@ -599,6 +614,13 @@
             border: 1px solid rgba(46, 139, 87, 0.2);
         }
 
+        .tech-tag.featured {
+            background-color: rgba(178, 55, 94, 0.12);
+            color: var(--btn-accent-hover);
+            border: 1px solid rgba(178, 55, 94, 0.4);
+            font-weight: 700;
+        }
+
         .project-link {
             color: var(--navy-light);
             text-decoration: none;
@@ -617,6 +639,24 @@
         .project-link:hover {
             background-color: var(--btn-accent);
             border-color: var(--btn-accent);
+            color: white;
+        }
+
+        .project-link-primary {
+            background-color: var(--navy-dark);
+            color: white;
+            border-color: var(--navy-dark);
+        }
+
+        .project-link-accent {
+            background-color: var(--btn-accent);
+            color: white;
+            border-color: var(--btn-accent);
+        }
+
+        .project-link-accent:hover {
+            background-color: var(--btn-accent-hover);
+            border-color: var(--btn-accent-hover);
             color: white;
         }
 
@@ -758,6 +798,8 @@
             <span class="pill">Python</span>
             <span class="pill">SQL</span>
             <span class="pill" data-i18n="pill_ml">Machine Learning</span>
+            <span class="pill pill-featured">Streamlit</span>
+            <span class="pill pill-featured">Vercel</span>
         </div>
 
         <div class="actions">
@@ -793,7 +835,7 @@
             <h2 class="section-title" data-i18n="section_profile">Perfil Profesional</h2>
             <div class="profile-card">
                 <p data-i18n="profile_desc">
-                    Soy Data Analyst con orientación en el sector Healthcare & Pharma. Utilizo Python, SQL y fundamentos de Machine Learning, con manejo complementario de Power BI y Azure, para transformar datos clínicos y comerciales en decisiones accionables. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de neurólogos especializados en Esclerosis Múltiple, brindando trato personalizado, seguimiento y farmacovigilancia a 120 pacientes y trabajando con sistemas CRM— me aporta experiencia en el manejo responsable de datos sensibles, visión de negocio y comunicación clara con distintos equipos.
+                    Soy Data Analyst orientada al sector Healthcare & Pharma, enfocada en transformar datos clínicos y comerciales en decisiones accionables. Domino <strong>Python</strong> (Pandas, NumPy, Scikit-learn), <strong>SQL</strong>, análisis y modelado de datos, <strong>Machine Learning</strong>, IA aplicada (<strong>RAG</strong> y <strong>NLP</strong>) y consumo de <strong>APIs</strong>, además del despliegue de aplicaciones interactivas con <strong>Streamlit</strong> y <strong>Vercel</strong> (Next.js), junto con manejo complementario de <strong>Power BI</strong> y <strong>Azure</strong>. Complemento esta base técnica con competencias en <strong>farmacovigilancia</strong>, fármacos biológicos, seguimiento de pacientes y manejo responsable de datos sensibles, así como visión de negocio, gestión de riesgos, <strong>Key Account Management (KAM)</strong>, sistemas <strong>CRM</strong> y comunicación efectiva con equipos multidisciplinarios.
                 </p>
             </div>
         </section>
@@ -803,17 +845,16 @@
             <h2 class="section-title" data-i18n="section_exp">Experiencia Laboral</h2>
             <div class="timeline">
                 
-                <!-- Formación y Proyectos UOC -->
+                <!-- Proyectos Aplicados de Data Science & IA Clínica -->
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="exp_date_uoc">2024 — Presente</div>
-                    <div class="timeline-title" data-i18n="exp_title_uoc">Formación y Proyectos en Ciencia de Datos (autodidacta)</div>
-                    <div class="timeline-subtitle" data-i18n="exp_subtitle_uoc">Ciencia de Datos Aplicada</div>
+                    <div class="timeline-title" data-i18n="exp_title_uoc" style="margin-bottom: 1.2rem;">Proyectos Aplicados de Data Science &amp; IA Clínica</div>
                     <div class="timeline-content">
                         <ul>
-                            <li data-i18n="exp_uoc_bullet1">Cursé formación estructurada en Python (pandas, programación orientada a objetos, control de flujo, manejo de excepciones) y control de versiones con Git/GitHub.</li>
-                            <li data-i18n="exp_uoc_bullet2">Desarrollé un pipeline de ingesta y almacenamiento (SQLite) de artículos científicos de PubMed sobre enfermedad cardiovascular, con un asistente de consulta basado en RAG.</li>
-                            <li data-i18n="exp_uoc_bullet3">Construí un modelo de predicción de riesgo cardiovascular: limpieza de datos, ingeniería de variables y pipeline de preprocesamiento, comunicado en una app interactiva y una presentación con estadística embebida.</li>
-                            <li data-i18n="exp_uoc_bullet4">Diseñé y desplegué (Next.js, Vercel) un portal de proyectos de datos y, como proyecto de curso, el sitio de un caso práctico simulando la creación de una startup de datos.</li>
+                            <li data-i18n="exp_uoc_bullet1"><strong>Sistemas RAG e IA Clínica:</strong> Desarrollé asistentes conversacionales con recuperación aumentada y política de grounding estricto — <em>Sofia</em> (244 documentos clínicos de psicofarmacología e interacciones CYP450) y pipelines de ingesta desde PubMed/NCBI con almacenamiento en SQLite e indexación semántica en FAISS con citas verificables (PMID).</li>
+                            <li data-i18n="exp_uoc_bullet2"><strong>Modelado Predictivo y Epidemiología:</strong> Construí un pipeline de Machine Learning sin fuga de datos en Scikit-Learn sobre la cohorte longitudinal Framingham (4.238 pacientes) para predicción de riesgo coronario a 10 años, incluyendo validación fisiológica, ingeniería de biomarcadores, calibración probabilística y análisis de Odds Ratios.</li>
+                            <li data-i18n="exp_uoc_bullet3"><strong>Motores Clínicos, APIs y Farmacovigilancia:</strong> Diseñé un prototipo de verificación de prescripciones (<em>Safe-AI</em>) con motor determinista en SQLite para interacciones y contraindicaciones, API en FastAPI compatible con el estándar HL7 FHIR CDS Hooks, estimador auxiliar Random Forest y análisis exploratorio de señales OpenFDA FAERS (PRR/ROR).</li>
+                            <li data-i18n="exp_uoc_bullet4"><strong>Despliegue End-to-End y Storytelling:</strong> Publiqué aplicaciones analíticas interactivas y multilingües en <strong>Streamlit</strong> y frontends web con Next.js en <strong>Vercel</strong> — incluyendo modelado energético y ROI residencial (VDI 2067, API Open-Meteo/DWD, escenarios EU ETS-2) — aplicando control de versiones con Git/GitHub y reproducibilidad técnica.</li>
                         </ul>
                     </div>
                 </div>
@@ -872,8 +913,9 @@
                         <li class="skill-item">Python & SQL</li>
                         <li class="skill-item" data-i18n="skill_analysis">Análisis y Modelado de Datos</li>
                         <li class="skill-item">Machine Learning & IA</li>
+                        <li class="skill-item skill-featured" data-i18n="skill_deploy"><strong>Streamlit & Vercel</strong> (Despliegue de Apps)</li>
                         <li class="skill-item">Pandas & NumPy</li>
-                        <li class="skill-item">RAG / NLP & Streamlit</li>
+                        <li class="skill-item">RAG & NLP</li>
                         <li class="skill-item">Power BI & Azure</li>
                         <li class="skill-item" data-i18n="skill_api">Consumo de APIs</li>
                     </ul>
@@ -910,7 +952,7 @@
                     <div class="project-tech mono">
                         <span class="tech-tag">Python</span>
                         <span class="tech-tag">RAG / LLM</span>
-                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag featured">Streamlit</span>
                         <span class="tech-tag">NLP</span>
                         <span class="tech-tag" data-i18n="tag_safety">Farmacovigilancia</span>
                     </div>
@@ -924,11 +966,49 @@
                 </div>
 
                 <div class="project-card">
+                    <div class="project-title" data-i18n="proj3_title">Safe-AI — Motor de Reglas Farmacológicas y API CDS Hooks</div>
+                    <div class="project-tech mono">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">FastAPI / FHIR</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag featured">Streamlit</span>
+                        <span class="tech-tag featured">Vercel</span>
+                        <span class="tech-tag">Next.js</span>
+                    </div>
+                    <div class="project-desc" data-i18n="proj3_desc">
+                        Prototipo de verificación de prescripciones sobre datos sintéticos: motor determinista en SQLite para interacciones fármaco-fármaco y contraindicaciones, API FastAPI compatible con HL7 FHIR CDS Hooks, estimador auxiliar con Random Forest y módulo exploratorio OpenFDA FAERS (PRR/ROR). Desplegado en Streamlit y Next.js en Vercel.
+                    </div>
+                    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: auto;">
+                        <a href="https://safe-ai-pharma.streamlit.app" target="_blank" rel="noopener noreferrer" class="project-link project-link-primary">🚀 <span data-i18n="proj_demo_streamlit">App en Streamlit</span></a>
+                        <a href="https://safe-ai-frontend.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link project-link-accent">🌐 <span data-i18n="proj_demo_vercel">Web en Vercel</span></a>
+                        <a href="https://github.com/anacolinaarismendi/Safe-AI" target="_blank" rel="noopener noreferrer" class="project-link">🔗 <span data-i18n="proj_link">Ver repositorio</span></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-title" data-i18n="proj4_title">CardioRisk Studio — Predicción de Riesgo Cardiovascular (Framingham)</div>
+                    <div class="project-tech mono">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag featured">Streamlit</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag" data-i18n="tag_epi">Epidemiología Clínica</span>
+                    </div>
+                    <div class="project-desc" data-i18n="proj4_desc">
+                        Sistema de modelado epidemiológico y Machine Learning sobre la cohorte longitudinal Framingham Heart Study (4.238 pacientes validados) para predecir riesgo coronario a 10 años. Implementa pipeline Scikit-Learn sin fuga de datos (imputación, winsorización post-split y escalado), comparación de modelos con Regresión Logística calibrada (ROC-AUC 0,71; sensibilidad 62,8%; Brier 0,118) y Odds Ratios clínicos en una app interactiva multilingüe de 7 módulos en Streamlit.
+                    </div>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: auto;">
+                        <a href="https://share.streamlit.io/anacolinaarismendi/cardiovascular-disease/main/App/app.py" target="_blank" rel="noopener noreferrer" class="project-link project-link-primary">🚀 <span data-i18n="proj_demo">Ver aplicación</span></a>
+                        <a href="https://github.com/anacolinaarismendi/Cardiovascular-Disease" target="_blank" rel="noopener noreferrer" class="project-link">🔗 <span data-i18n="proj_link">Ver repositorio</span></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
                     <div class="project-title" data-i18n="proj2_title">Gas-to-HeatPump Advisor — Modelado Energético y ROI (Frankfurt)</div>
                     <div class="project-tech mono">
                         <span class="tech-tag">Python</span>
                         <span class="tech-tag">Scikit-learn</span>
-                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag featured">Streamlit</span>
                         <span class="tech-tag">Plotly</span>
                         <span class="tech-tag">Open-Meteo API</span>
                     </div>
@@ -949,14 +1029,12 @@
             <h2 class="section-title" data-i18n="section_edu">Educación y Formación</h2>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-date" data-i18n="edu1_date">2024 — En curso</div>
-                    <div class="timeline-title" data-i18n="edu1_title">Grado en Ciencia de Datos Aplicada</div>
-                    <div class="timeline-subtitle">Universitat Oberta de Catalunya (UOC)</div>
-                </div>
-                <div class="timeline-item">
                     <div class="timeline-date" data-i18n="edu_bootcamp_date">Finalizado · Abr 2026</div>
                     <div class="timeline-title" data-i18n="edu_bootcamp_title">Bootcamp en Data & IA</div>
-                    <div class="timeline-subtitle">Upgrade hub</div>
+                    <div class="timeline-subtitle">
+                        <span>Upgrade hub</span>
+                        <a href="https://artifacts.credential.net/52edpn1s/certificate/96a8ad767a8caedd60c2bc4e52ea5913/master.encrypted.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-i18n="cert_view_diploma">📄 Ver diploma oficial</a>
+                    </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="edu2_date">Mar 2017 — Nov 2017</div>
@@ -968,7 +1046,7 @@
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-date" data-i18n="edu3_date">2012 — 2017</div>
-                    <div class="timeline-title" data-i18n="edu3_title">Estudios de Medicina en formación</div>
+                    <div class="timeline-title" data-i18n="edu3_title">Estudios de Medicina (Coursework)</div>
                     <div class="timeline-subtitle">Universidad de la República (UdelaR)</div>
                 </div>
             </div>
@@ -1052,15 +1130,14 @@
                 metric_3: "Formación continua en IA y Machine Learning", 
 
                 section_profile: "Perfil Profesional",
-                profile_desc: "Soy Data Analyst con orientación en el sector Healthcare & Pharma. Utilizo Python, SQL y fundamentos de Machine Learning, con manejo complementario de Power BI y Azure, para transformar datos clínicos y comerciales en decisiones accionables. Cuento con un Bootcamp en Data & IA finalizado (Upgrade hub). Mi trayectoria previa en el sector farmacéutico —gestionando una cartera de neurólogos especializados en Esclerosis Múltiple, brindando trato personalizado, seguimiento y farmacovigilancia a 120 pacientes y trabajando con sistemas CRM— me aporta experiencia en el manejo responsable de datos sensibles, visión de negocio y comunicación clara con distintos equipos.",
+                profile_desc: "Soy Data Analyst orientada al sector Healthcare & Pharma, enfocada en transformar datos clínicos y comerciales en decisiones accionables. Domino <strong>Python</strong> (Pandas, NumPy, Scikit-learn), <strong>SQL</strong>, análisis y modelado de datos, <strong>Machine Learning</strong>, IA aplicada (<strong>RAG</strong> y <strong>NLP</strong>) y consumo de <strong>APIs</strong>, además del despliegue de aplicaciones interactivas con <strong>Streamlit</strong> y <strong>Vercel</strong> (Next.js), junto con manejo complementario de <strong>Power BI</strong> y <strong>Azure</strong>. Complemento esta base técnica con competencias en <strong>farmacovigilancia</strong>, fármacos biológicos, seguimiento de pacientes y manejo responsable de datos sensibles, así como visión de negocio, gestión de riesgos, <strong>Key Account Management (KAM)</strong>, sistemas <strong>CRM</strong> y comunicación efectiva con equipos multidisciplinarios.",
                 section_exp: "Experiencia Laboral",
                 exp_date_uoc: "2024 — Presente",
-                exp_title_uoc: "Formación y Proyectos en Ciencia de Datos (autodidacta)",
-                exp_subtitle_uoc: "Ciencia de Datos Aplicada",
-                exp_uoc_bullet1: "Cursé formación estructurada en Python (pandas, programación orientada a objetos, control de flujo, manejo de excepciones) y control de versiones con Git/GitHub.",
-                exp_uoc_bullet2: "Desarrollé un pipeline de ingesta y almacenamiento (SQLite) de artículos científicos de PubMed sobre enfermedad cardiovascular, con un asistente de consulta basado en RAG.",
-                exp_uoc_bullet3: "Construí un modelo de predicción de riesgo cardiovascular: limpieza de datos, ingeniería de variables y pipeline de preprocesamiento, comunicado en una app interactiva y una presentación con estadística embebida.",
-                exp_uoc_bullet4: "Diseñé y desplegué (Next.js, Vercel) un portal de proyectos de datos y, como proyecto de curso, el sitio de un caso práctico simulando la creación de una startup de datos.",
+                exp_title_uoc: "Proyectos Aplicados de Data Science & IA Clínica",
+                exp_uoc_bullet1: "<strong>Sistemas RAG e IA Clínica:</strong> Desarrollé asistentes conversacionales con recuperación aumentada y política de grounding estricto — <em>Sofia</em> (244 documentos clínicos de psicofarmacología e interacciones CYP450) y pipelines de ingesta desde PubMed/NCBI con almacenamiento en SQLite e indexación semántica en FAISS con citas verificables (PMID).",
+                exp_uoc_bullet2: "<strong>Modelado Predictivo y Epidemiología:</strong> Construí un pipeline de Machine Learning sin fuga de datos en Scikit-Learn sobre la cohorte longitudinal Framingham (4.238 pacientes) para predicción de riesgo coronario a 10 años, incluyendo validación fisiológica, ingeniería de biomarcadores, calibración probabilística y análisis de Odds Ratios.",
+                exp_uoc_bullet3: "<strong>Motores Clínicos, APIs y Farmacovigilancia:</strong> Diseñé un prototipo de verificación de prescripciones (<em>Safe-AI</em>) con motor determinista en SQLite para interacciones y contraindicaciones, API en FastAPI compatible con el estándar HL7 FHIR CDS Hooks, estimador auxiliar Random Forest y análisis exploratorio de señales OpenFDA FAERS (PRR/ROR).",
+                exp_uoc_bullet4: "<strong>Despliegue End-to-End y Storytelling:</strong> Publiqué aplicaciones analíticas interactivas y multilingües en <strong>Streamlit</strong> y frontends web con Next.js en <strong>Vercel</strong> — incluyendo modelado energético y ROI residencial (VDI 2067, API Open-Meteo/DWD, escenarios EU ETS-2) — aplicando control de versiones con Git/GitHub y reproducibilidad técnica.",
                 exp_date_courses: "Feb 2023 — Jul 2023",
                 exp_title_courses: "Cursos",
                 exp_subtitle_courses: "FomentFormacio, Barcelona",
@@ -1075,7 +1152,7 @@
                 exp_bullet2: "<strong>Seguimiento Personalizado y Farmacovigilancia:</strong> Visitadora médica especializada en Esclerosis Múltiple: brindé trato personalizado y seguimiento continuo a 120 pacientes en tratamiento con Blastoferon, recopilando y reportando datos de seguridad y adherencia en farmacovigilancia.",
                 exp_bullet4: "<strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento.",
                 section_skills: "Habilidades por Dominio",
-                skill_group1: "Ciencia de Datos & Análisis", skill_analysis: "Análisis y Modelado de Datos", skill_api: "Consumo de APIs",
+                skill_group1: "Ciencia de Datos & Análisis", skill_analysis: "Análisis y Modelado de Datos", skill_deploy: "<strong>Streamlit & Vercel</strong> (Despliegue de Apps)", skill_api: "Consumo de APIs",
                 skill_group2: "Sector Farmacéutico", skill_pharma: "Farmacovigilancia", skill_bio: "Fármacos Biológicos", skill_safety: "Seguimiento de Pacientes",
                 skill_group3: "Estrategia & KAM", skill_crm: "Sistemas CRM", skill_plan: "Visión de Negocio", skill_risk: "Gestión de Riesgos",
                 section_projects: "Proyectos Data Science",
@@ -1083,14 +1160,20 @@
                 proj1_desc: "Sistema de soporte a la decisión clínica y generación aumentada por recuperación (RAG) enfocado en psicofarmacología basada en la evidencia. Integra 244 documentos clínicos consolidados (Jufe, Stahl, CANMAT) para consulta posológica, análisis de interacciones enzimáticas del citocromo P450 y alertas de seguridad con política de grounding estricto.",
                 proj2_title: "Gas-to-HeatPump Advisor — Modelado Energético y ROI (Frankfurt)",
                 proj2_desc: "Aplicación interactiva multilingüe que modela el consumo de gas residencial en Frankfurt am Main mediante regresión lineal física con Grados-Día de Calefacción (estándar VDI 2067 y datos Open-Meteo/DWD). Cuantifica bandas de incertidumbre climática (P10–P90) y compara el coste acumulado a 15 años entre caldera de gas y sistema híbrido (bomba de calor + gas) bajo escenarios EU ETS-2.",
+                proj3_title: "Safe-AI — Motor de Reglas Farmacológicas y API CDS Hooks",
+                proj3_desc: "Prototipo de verificación de prescripciones sobre datos sintéticos: motor determinista en SQLite para interacciones fármaco-fármaco y contraindicaciones, API FastAPI compatible con HL7 FHIR CDS Hooks, estimador auxiliar con Random Forest y módulo exploratorio OpenFDA FAERS (PRR/ROR). Desplegado en Streamlit y Next.js en Vercel.",
+                proj4_title: "CardioRisk Studio — Predicción de Riesgo Cardiovascular (Framingham)",
+                proj4_desc: "Sistema de modelado epidemiológico y Machine Learning sobre la cohorte longitudinal Framingham Heart Study (4.238 pacientes validados) para predecir riesgo coronario a 10 años. Implementa pipeline Scikit-Learn sin fuga de datos (imputación, winsorización post-split y escalado), comparación de modelos con Regresión Logística calibrada (ROC-AUC 0,71; sensibilidad 62,8%; Brier 0,118) y Odds Ratios clínicos en una app interactiva multilingüe de 7 módulos en Streamlit.",
                 proj_demo: "Ver aplicación",
+                proj_demo_streamlit: "App en Streamlit",
+                proj_demo_vercel: "Web en Vercel",
                 proj_link: "Ver repositorio",
                 tag_safety: "Farmacovigilancia",
+                tag_epi: "Epidemiología Clínica",
                 section_edu: "Educación y Formación",
-                edu1_date: "2024 — En curso", edu1_title: "Grado en Ciencia de Datos Aplicada",
                 edu_bootcamp_date: "Finalizado · Abr 2026", edu_bootcamp_title: "Bootcamp en Data & IA",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico",
-                edu3_date: "2012 — 2017", edu3_title: "Estudios de Medicina en formación", 
+                edu3_date: "2012 — 2017", edu3_title: "Estudios de Medicina (Coursework)", 
                 section_lang: "Idiomas", lang_es: "Español", lang_es_lvl: "Nativo", lang_en: "Inglés", lang_en_lvl: "Fluido / Profesional", lang_de: "Alemán", lang_de_lvl: "Básico (A1-A2) en formación",
                 cert_view: "📄 Ver certificado", cert_view_diploma: "📄 Ver diploma oficial",
                 footer_contact: "Contacto y Enlaces", footer_copy: "Todos los derechos reservados."
@@ -1107,15 +1190,14 @@
                 metric_3: "Continuous training in AI and Machine Learning", 
 
                 section_profile: "Professional Profile",
-                profile_desc: "I am a Data Analyst oriented toward the Healthcare & Pharma sector. I use Python, SQL, and Machine Learning fundamentals, with complementary hands-on skills in Power BI and Azure, to turn clinical and commercial data into actionable decisions. I have completed a Data & AI Bootcamp (Upgrade hub). My prior pharmaceutical experience—managing a portfolio of neurologists specialized in Multiple Sclerosis, providing personalized care, ongoing follow-up, and pharmacovigilance to 120 patients, and working with CRM systems—gives me experience handling sensitive data responsibly, business acumen, and clear communication across teams.",
+                profile_desc: "I am a Data Analyst focused on the Healthcare & Pharma sector, dedicated to turning clinical and commercial data into actionable decisions. My technical skill set covers <strong>Python</strong> (Pandas, NumPy, Scikit-learn), <strong>SQL</strong>, data analysis and modeling, <strong>Machine Learning</strong>, applied AI (<strong>RAG</strong> and <strong>NLP</strong>), and <strong>API</strong> consumption, along with deploying interactive applications on <strong>Streamlit</strong> and <strong>Vercel</strong> (Next.js) and complementary proficiency in <strong>Power BI</strong> and <strong>Azure</strong>. I pair this technical foundation with domain expertise in <strong>pharmacovigilance</strong>, biological drugs, patient follow-up, and responsible handling of sensitive data, complemented by business acumen, risk management, <strong>Key Account Management (KAM)</strong>, <strong>CRM</strong> systems, and clear communication across multidisciplinary teams.",
                 section_exp: "Work Experience",
                 exp_date_uoc: "2024 — Present",
-                exp_title_uoc: "Data Science Training and Projects (Self-taught)",
-                exp_subtitle_uoc: "Applied Data Science",
-                exp_uoc_bullet1: "Completed structured training in Python (pandas, object-oriented programming, control flow, exception handling) and version control with Git/GitHub.",
-                exp_uoc_bullet2: "Developed an ingestion and storage pipeline (SQLite) for PubMed scientific articles on cardiovascular disease, with a RAG-based query assistant.",
-                exp_uoc_bullet3: "Built a cardiovascular risk prediction model: data cleaning, feature engineering, and preprocessing pipeline, communicated in an interactive app and a presentation with embedded statistics.",
-                exp_uoc_bullet4: "Designed and deployed (Next.js, Vercel) a data projects portal and, as a course project, the site for a case study simulating the creation of a data startup.",
+                exp_title_uoc: "Applied Data Science & Clinical AI Projects",
+                exp_uoc_bullet1: "<strong>RAG Systems & Clinical AI:</strong> Built Retrieval-Augmented Generation assistants with strict grounding — <em>Sofia</em> (244 clinical psychopharmacology documents and CYP450 interaction analysis) alongside PubMed/NCBI ingestion pipelines with SQLite storage and FAISS semantic indexing with verifiable PMID citations.",
+                exp_uoc_bullet2: "<strong>Predictive Modeling & Clinical Epidemiology:</strong> Built a zero-data-leakage Scikit-Learn Machine Learning pipeline on the longitudinal Framingham cohort (4,238 patients) for 10-year coronary risk prediction, covering physiological validation, biomarker feature engineering, probability calibration, and multivariate Odds Ratios.",
+                exp_uoc_bullet3: "<strong>Clinical Rule Engines, APIs & Pharmacovigilance:</strong> Designed a prescription-checking prototype (<em>Safe-AI</em>) featuring a deterministic SQLite engine for drug-drug interactions and contraindications, a FastAPI service supporting HL7 FHIR CDS Hooks, an auxiliary Random Forest estimator, and exploratory OpenFDA FAERS signal detection (PRR/ROR).",
+                exp_uoc_bullet4: "<strong>End-to-End Deployment & Data Storytelling:</strong> Shipped multilingual interactive analytics apps on <strong>Streamlit</strong> and Next.js web frontends on <strong>Vercel</strong> — including residential energy and ROI modeling (VDI 2067, Open-Meteo/DWD API, EU ETS-2 scenarios) — applying Git/GitHub version control and reproducible engineering practices.",
                 exp_date_courses: "Feb 2023 — Jul 2023",
                 exp_title_courses: "Courses",
                 exp_subtitle_courses: "FomentFormacio, Barcelona",
@@ -1130,7 +1212,7 @@
                 exp_bullet2: "<strong>Personalized Follow-up & Pharmacovigilance:</strong> Medical representative specialized in Multiple Sclerosis: provided personalized care and ongoing follow-up to 120 patients treated with Blastoferon, collecting and reporting safety and adherence data for pharmacovigilance.",
                 exp_bullet4: "<strong>Care Practice Optimization:</strong> Delivered medication kit training and analyzed qualitative feedback from patients and specialists to improve patient support protocols.",
                 section_skills: "Domain Skills",
-                skill_group1: "Data Science & Analysis", skill_analysis: "Data Analysis & Modeling", skill_api: "API Consumption",
+                skill_group1: "Data Science & Analysis", skill_analysis: "Data Analysis & Modeling", skill_deploy: "<strong>Streamlit & Vercel</strong> (App Deployment)", skill_api: "API Consumption",
                 skill_group2: "Pharmaceutical Sector", skill_pharma: "Pharmacovigilance", skill_bio: "Biological Drugs", skill_safety: "Patient Follow-up",
                 skill_group3: "Strategy & KAM", skill_crm: "CRM Systems", skill_plan: "Business Acumen", skill_risk: "Risk Management",
                 section_projects: "Data Science Projects",
@@ -1138,14 +1220,20 @@
                 proj1_desc: "Clinical Decision Support System (CDSS) and Retrieval-Augmented Generation (RAG) focused on evidence-based psychopharmacology. Integrates 244 consolidated clinical documents (Jufe, Stahl, CANMAT) for dosing queries, cytochrome P450 enzyme interaction analysis, and safety alerts with strict grounding.",
                 proj2_title: "Gas-to-HeatPump Advisor — Energy Modeling & ROI (Frankfurt)",
                 proj2_desc: "Multilingual interactive Streamlit app modeling residential natural gas consumption in Frankfurt am Main using physics-based Linear Regression with Heating Degree Days (VDI 2067 standard & Open-Meteo/DWD data). Quantifies climate uncertainty bands (P10–P90) and compares 15-year cumulative ROI between a gas boiler and a hybrid heat pump system under EU ETS-2 carbon price scenarios.",
+                proj3_title: "Safe-AI — Drug Rules Engine & CDS Hooks API",
+                proj3_desc: "Prescription-checking prototype built on synthetic data: deterministic SQLite rules engine for drug-drug interactions and contraindications, FastAPI service supporting HL7 FHIR CDS Hooks, auxiliary Random Forest estimator, and exploratory OpenFDA FAERS signal detection (PRR/ROR). Deployed on Streamlit and Next.js on Vercel.",
+                proj4_title: "CardioRisk Studio — Cardiovascular Risk Prediction (Framingham)",
+                proj4_desc: "Epidemiological modeling and Machine Learning system built on the longitudinal Framingham Heart Study cohort (4,238 validated patients) to predict 10-year coronary heart disease risk. Features a zero-data-leakage Scikit-Learn pipeline (post-split imputation, winsorization, and scaling), model benchmarking with calibrated Logistic Regression (ROC-AUC 0.71, 62.8% recall, Brier 0.118), and multivariate clinical Odds Ratios in a 7-module multilingual Streamlit app.",
                 proj_demo: "View live app",
+                proj_demo_streamlit: "Streamlit App",
+                proj_demo_vercel: "Vercel Web",
                 proj_link: "View repository",
                 tag_safety: "Pharmacovigilance",
+                tag_epi: "Clinical Epidemiology",
                 section_edu: "Education & Background",
-                edu1_date: "2024 — In progress", edu1_title: "BSc in Applied Data Science",
                 edu_bootcamp_date: "Completed · Apr 2026", edu_bootcamp_title: "Data & AI Bootcamp",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Professional Medical Representative – Commercial Management & Pharma Marketing",
-                edu3_date: "2012 — 2017", edu3_title: "Medical Studies (In progress / Coursework)", 
+                edu3_date: "2012 — 2017", edu3_title: "Medical Studies (Coursework)", 
                 section_lang: "Languages", lang_es: "Spanish", lang_es_lvl: "Native", lang_en: "English", lang_en_lvl: "Fluent / Professional", lang_de: "German", lang_de_lvl: "Basic (A1-A2) in training",
                 cert_view: "📄 View certificate", cert_view_diploma: "📄 View official diploma",
                 footer_contact: "Contact & Links", footer_copy: "All rights reserved."
@@ -1162,15 +1250,14 @@
                 metric_3: "Kontinuierliche Weiterbildung in KI und ML", 
 
                 section_profile: "Berufsprofil",
-                profile_desc: "Ich bin Data Analystin mit Ausrichtung auf den Bereich Healthcare & Pharma. Ich nutze Python, SQL und Grundlagen des Machine Learning, ergänzt durch Power BI und Azure, um klinische und kommerzielle Daten in fundierte Entscheidungen zu verwandeln. Ich habe ein Data & AI Bootcamp (Upgrade hub) erfolgreich abgeschlossen. Meine vorherige Erfahrung in der Pharmabranche – Betreuung eines Portfolios von auf Multiple Sklerose spezialisierten Neurologen, persönliche Begleitung, Follow-up und Pharmakovigilanz für 120 Patienten sowie die Arbeit mit CRM-Systemen – verleiht mir Erfahrung im verantwortungsvollen Umgang mit sensiblen Daten, Geschäftsverständnis und klare Kommunikation im Team.",
+                profile_desc: "Ich bin Data Analystin mit Fokus auf den Bereich Healthcare & Pharma und darauf spezialisiert, klinische und kommerzielle Daten in fundierte Entscheidungen zu überführen. Mein technisches Kompetenzprofil umfasst <strong>Python</strong> (Pandas, NumPy, Scikit-learn), <strong>SQL</strong>, Datenanalyse und -modellierung, <strong>Machine Learning</strong>, angewandte KI (<strong>RAG</strong> und <strong>NLP</strong>) sowie <strong>API</strong>-Nutzung, ergänzt durch das Deployment interaktiver Anwendungen mit <strong>Streamlit</strong> und <strong>Vercel</strong> (Next.js) sowie Kenntnisse in <strong>Power BI</strong> und <strong>Azure</strong>. Diese technische Basis verbinde ich mit Fachkompetenzen in <strong>Pharmakovigilanz</strong>, biologischen Arzneimitteln, Patientenbegleitung und dem verantwortungsvollen Umgang mit sensiblen Daten sowie Geschäftsverständnis, Risikomanagement, <strong>Key Account Management (KAM)</strong>, <strong>CRM</strong>-Systemen und klarer Kommunikation in multidisziplinären Teams.",
                 section_exp: "Berufserfahrung",
                 exp_date_uoc: "2024 — Heute",
-                exp_title_uoc: "Ausbildung und Projekte in Data Science (Autodidaktisch)",
-                exp_subtitle_uoc: "Applied Data Science",
-                exp_uoc_bullet1: "Absolvierte strukturierte Schulungen in Python (Pandas, objektorientierte Programmierung, Kontrollfluss, Ausnahmebehandlung) und Versionskontrolle mit Git/GitHub.",
-                exp_uoc_bullet2: "Entwickelte eine Ingestions- und Speicherpipeline (SQLite) für wissenschaftliche PubMed-Artikel über Herz-Kreislauf-Erkrankungen mit einem RAG-basierten Abfrage-Assistenten.",
-                exp_uoc_bullet3: "Erstellte ein Modell zur Vorhersage des kardiovaskulären Risikos: Datenbereinigung, Feature-Engineering und Preprocessing-Pipeline, präsentiert in einer interaktiven App und einer Präsentation mit eingebetteten Statistiken.",
-                exp_uoc_bullet4: "Entwarf und implementierte (Next.js, Vercel) ein Portal für Datenprojekte sowie als Kursprojekt die Website einer Fallstudie, die die Gründung eines Daten-Startups simuliert.",
+                exp_title_uoc: "Angewandte Data-Science- & Clinical-AI-Projekte",
+                exp_uoc_bullet1: "<strong>RAG-Systeme & Klinische KI:</strong> Entwickelte Retrieval-Augmented-Generation-Assistenten mit striktem Grounding – <em>Sofia</em> (244 klinische Dokumente zur Psychopharmakologie und CYP450-Interaktionen) sowie PubMed/NCBI-Ingestionspipelines mit SQLite-Speicherung und semantischer FAISS-Indexierung mit überprüfbaren PMID-Quellen.",
+                exp_uoc_bullet2: "<strong>Prädiktive Modellierung & Klinische Epidemiologie:</strong> Entwickelte eine Scikit-Learn-Machine-Learning-Pipeline ohne Datenleck auf der longitudinalen Framingham-Kohorte (4.238 Patienten) zur 10-Jahres-Prognose des koronaren Risikos – inklusive physiologischer Validierung, Biomarker-Feature-Engineering, Wahrscheinlichkeitskalibrierung und multivariater Odds Ratios.",
+                exp_uoc_bullet3: "<strong>Klinische Regelengines, APIs & Pharmakovigilanz:</strong> Entwarf einen Prototyp zur Verordnungsprüfung (<em>Safe-AI</em>) mit deterministischer SQLite-Engine für Wechselwirkungen und Kontraindikationen, HL7-FHIR-CDS-Hooks-kompatibler FastAPI-Schnittstelle, ergänzendem Random-Forest-Schätzer und explorativer OpenFDA-FAERS-Signalerkennung (PRR/ROR).",
+                exp_uoc_bullet4: "<strong>End-to-End-Deployment & Data Storytelling:</strong> Veröffentlichte mehrsprachige interaktive Analyse-Apps auf <strong>Streamlit</strong> sowie Next.js-Web-Frontends auf <strong>Vercel</strong> – einschließlich Energiemodellierung und ROI-Analyse (VDI 2067, Open-Meteo/DWD-API, EU-ETS-2-Szenarien) – unter Anwendung von Git/GitHub-Versionskontrolle und reproduzierbaren Workflows.",
                 exp_date_courses: "Feb 2023 — Jul 2023",
                 exp_title_courses: "Kurse",
                 exp_subtitle_courses: "FomentFormacio, Barcelona",
@@ -1185,7 +1272,7 @@
                 exp_bullet2: "<strong>Persönliche Patientenbegleitung & Pharmakovigilanz:</strong> Pharmareferentin spezialisiert auf Multiple Sklerose: bot persönliche Betreuung und laufendes Follow-up für 120 Patienten unter Blastoferon-Therapie und dokumentierte Sicherheits- und Adhärenzdaten für die Pharmakovigilanz.",
                 exp_bullet4: "<strong>Praxisoptimierung:</strong> Führte Schulungen zur Anwendung des Medikamenten-Kits durch und analysierte qualitatives Feedback von Patienten und Fachärzten zur Verbesserung der Betreuungsprotokolle.",
                 section_skills: "Fähigkeiten",
-                skill_group1: "Data Science & Analyse", skill_analysis: "Datenanalyse & Modellierung", skill_api: "API-Nutzung",
+                skill_group1: "Data Science & Analyse", skill_analysis: "Datenanalyse & Modellierung", skill_deploy: "<strong>Streamlit & Vercel</strong> (App-Deployment)", skill_api: "API-Nutzung",
                 skill_group2: "Pharmasektor", skill_pharma: "Pharmakovigilanz", skill_bio: "Biologische Arzneimittel", skill_safety: "Patientenbegleitung",
                 skill_group3: "Strategie & KAM", skill_crm: "CRM-Systeme", skill_plan: "Geschäftsverständnis", skill_risk: "Risikomanagement",
                 section_projects: "Data Science Projekte",
@@ -1193,14 +1280,20 @@
                 proj1_desc: "Klinisches Entscheidungsunterstützungssystem (CDSS) und Retrieval-Augmented Generation (RAG) für evidenzbasierte Psychopharmakologie. Integriert 244 konsolidierte klinische Dokumente (Jufe, Stahl, CANMAT) für Dosierungsabfragen, Analyse von Cytochrom-P450-Interaktionen und Sicherheitswarnungen mit festem Grounding.",
                 proj2_title: "Gas-to-HeatPump Advisor — Energiemodellierung & ROI (Frankfurt)",
                 proj2_desc: "Mehrsprachige interaktive Streamlit-App zur physikalischen Modellierung des Erdgasverbrauchs in Frankfurt am Main mittels linearer Regression auf Basis von Heizgradtagen (VDI 2067 & Open-Meteo/DWD). Quantifiziert Klima-Unsicherheitsbänder (P10–P90) und vergleicht die 15-Jahres-Gesamtkosten zwischen Gasheizung und Hybridsystem (Wärmepumpe + Gas) unter EU-ETS-2-Szenarien.",
+                proj3_title: "Safe-AI — Arzneimittel-Regelengine & CDS-Hooks-API",
+                proj3_desc: "Prototyp zur Verordnungsprüfung auf Basis synthetischer Daten: deterministische SQLite-Regelengine für Arzneimittelinteraktionen und Kontraindikationen, FastAPI-Schnittstelle mit HL7 FHIR CDS Hooks, ergänzender Random-Forest-Schätzer sowie explorative OpenFDA-FAERS-Signalerkennung (PRR/ROR). Bereitgestellt über Streamlit und Next.js auf Vercel.",
+                proj4_title: "CardioRisk Studio — Kardiovaskuläre Risikoprognose (Framingham)",
+                proj4_desc: "Epidemiologisches Modellierungs- und Machine-Learning-System auf Basis der longitudinalen Framingham-Heart-Study-Kohorte (4.238 validierte Patienten) zur 10-Jahres-Prognose des koronaren Risikos. Beinhaltet eine Scikit-Learn-Pipeline ohne Datenleck (Post-Split-Imputation, Winsorisierung, Skalierung), Modellvergleich mit kalibrierter logistischer Regression (ROC-AUC 0,71; Sensitivität 62,8 %; Brier 0,118) sowie klinische Odds Ratios in einer mehrsprachigen 7-Modul-Streamlit-App.",
                 proj_demo: "Live-App ansehen",
+                proj_demo_streamlit: "Streamlit-App",
+                proj_demo_vercel: "Vercel-Web",
                 proj_link: "Repo ansehen",
                 tag_safety: "Pharmakovigilanz",
+                tag_epi: "Klinische Epidemiologie",
                 section_edu: "Ausbildung",
-                edu1_date: "2024 — In Bearbeitung", edu1_title: "B.Sc. Applied Data Science",
                 edu_bootcamp_date: "Abgeschlossen · Apr 2026", edu_bootcamp_title: "Data & AI Bootcamp",
                 edu2_date: "Mär 2017 — Nov 2017", edu2_title: "Pharmareferentin – Handelsmanagement und Pharma-Marketing",
-                edu3_date: "2012 — 2017", edu3_title: "Medizinstudium (in Ausbildung)", 
+                edu3_date: "2012 — 2017", edu3_title: "Medizinstudium (Coursework)", 
                 section_lang: "Sprachen", lang_es: "Spanisch", lang_es_lvl: "Muttersprache", lang_en: "Englisch", lang_en_lvl: "Fließend / Professionell", lang_de: "Deutsch", lang_de_lvl: "Grundkenntnisse (A1-A2)",
                 cert_view: "📄 Zertifikat anzeigen", cert_view_diploma: "📄 Offizielles Diplom anzeigen",
                 footer_contact: "Kontakt & Links", footer_copy: "Alle Rechte vorbehalten."
@@ -1217,15 +1310,14 @@
                 metric_3: "Formation continue en IA et Machine Learning", 
 
                 section_profile: "Profil Professionnel",
-                profile_desc: "Je suis Data Analyst orientée vers le secteur Healthcare & Pharma. J'utilise Python, SQL et les fondamentaux du Machine Learning, avec une maîtrise complémentaire de Power BI et Azure, pour transformer les données cliniques et commerciales en décisions concrètes. Je suis diplômée d'un Bootcamp en Data & IA (Upgrade hub). Mon expérience dans le secteur pharmaceutique — gestion d'un portefeuille de neurologues spécialisés en sclérose en plaques, accompagnement personnalisé, suivi et pharmacovigilance de 120 patients et utilisation de systèmes CRM — m'apporte une expérience dans la gestion responsable des données sensibles, une vision métier et une communication claire avec différentes équipes.",
+                profile_desc: "Je suis Data Analyst orientée vers le secteur Healthcare & Pharma, dédiée à la transformation des données cliniques et commerciales en décisions concrètes. Je maîtrise <strong>Python</strong> (Pandas, NumPy, Scikit-learn), <strong>SQL</strong>, l'analyse et la modélisation de données, le <strong>Machine Learning</strong>, l'IA appliquée (<strong>RAG</strong> et <strong>NLP</strong>) et la consommation d'<strong>APIs</strong>, ainsi que le déploiement d'applications interactives avec <strong>Streamlit</strong> et <strong>Vercel</strong> (Next.js), complétés par <strong>Power BI</strong> et <strong>Azure</strong>. J'allie cette base technique à des compétences en <strong>pharmacovigilance</strong>, médicaments biologiques, suivi des patients et gestion responsable des données sensibles, ainsi qu'à une solide vision métier, la gestion des risques, le <strong>Key Account Management (KAM)</strong>, les systèmes <strong>CRM</strong> et une communication claire au sein d'équipes multidisciplinaires.",
                 section_exp: "Expérience Professionnelle",
                 exp_date_uoc: "2024 — Présent",
-                exp_title_uoc: "Formation et Projets en Data Science (Autodidacte)",
-                exp_subtitle_uoc: "Data Science Appliquée",
-                exp_uoc_bullet1: "J'ai suivi une formation structurée en Python (pandas, programmation orientée objet, contrôle de flux, gestion des exceptions) et en contrôle de version avec Git/GitHub.",
-                exp_uoc_bullet2: "J'ai développé un pipeline d'ingestion et de stockage (SQLite) d'articles scientifiques PubMed sur les maladies cardiovasculaires, avec un assistant de requête basé sur le RAG.",
-                exp_uoc_bullet3: "J'ai construit un modèle de prédiction du risque cardiovasculaire : nettoyage des données, ingénierie des variables et pipeline de prétraitement, communiqué dans une application interactive et une présentation avec des statistiques intégrées.",
-                exp_uoc_bullet4: "J'ai conçu et déployé (Next.js, Vercel) un portail de projets de données et, comme projet de cours, le site d'une étude de cas simulant la création d'une startup de données.",
+                exp_title_uoc: "Projets Appliqués en Data Science & IA Clinique",
+                exp_uoc_bullet1: "<strong>Systèmes RAG & IA Clinique :</strong> J'ai développé des assistants conversationnels RAG à ancrage strict — <em>Sofia</em> (244 documents cliniques de psychopharmacologie et interactions CYP450) ainsi que des pipelines d'ingestion PubMed/NCBI avec stockage SQLite et indexation sémantique FAISS avec citations vérifiables (PMID).",
+                exp_uoc_bullet2: "<strong>Modélisation Prédictive & Épidémiologie Clinique :</strong> J'ai construit un pipeline Machine Learning Scikit-Learn sans fuite de données sur la cohorte longitudinale Framingham (4 238 patients) pour prédire le risque coronarien à 10 ans, incluant validation physiologique, ingénierie de biomarqueurs, calibration probabiliste et Odds Ratios multivariés.",
+                exp_uoc_bullet3: "<strong>Moteurs Cliniques, APIs & Pharmacovigilance :</strong> J'ai conçu un prototype de vérification de prescriptions (<em>Safe-AI</em>) combinant un moteur déterministe SQLite pour les interactions et contre-indications, une API FastAPI compatible HL7 FHIR CDS Hooks, un estimateur auxiliaire Random Forest et une détection exploratoire de signaux OpenFDA FAERS (PRR/ROR).",
+                exp_uoc_bullet4: "<strong>Déploiement End-to-End & Data Storytelling :</strong> J'ai déployé des applications analytiques interactives multilingues sur <strong>Streamlit</strong> et des frontends web Next.js sur <strong>Vercel</strong> — dont la modélisation énergétique et ROI résidentiel (VDI 2067, API Open-Meteo/DWD, scénarios EU ETS-2) — avec contrôle de version Git/GitHub et reproductibilité technique.",
                 exp_date_courses: "Fév 2023 — Juil 2023",
                 exp_title_courses: "Cours",
                 exp_subtitle_courses: "FomentFormacio, Barcelone",
@@ -1240,7 +1332,7 @@
                 exp_bullet2: "<strong>Suivi Personnalisé & Pharmacovigilance :</strong> Visiteuse médicale spécialisée en sclérose en plaques : j'ai assuré un accompagnement personnalisé et un suivi continu de 120 patients sous Blastoferon, en collectant et déclarant les données de sécurité et d'observance en pharmacovigilance.",
                 exp_bullet4: "<strong>Optimisation des Pratiques :</strong> J'ai formé les patients à l'utilisation du kit de traitement et analysé les retours qualitatifs des patients et spécialistes afin d'améliorer les protocoles d'accompagnement.",
                 section_skills: "Compétences par Domaine",
-                skill_group1: "Data Science & Analyse", skill_analysis: "Analyse et Modélisation de Données", skill_api: "Consommation d'APIs",
+                skill_group1: "Data Science & Analyse", skill_analysis: "Analyse et Modélisation de Données", skill_deploy: "<strong>Streamlit & Vercel</strong> (Déploiement d'Apps)", skill_api: "Consommation d'APIs",
                 skill_group2: "Secteur Pharmaceutique", skill_pharma: "Pharmacovigilance", skill_bio: "Médicaments Biologiques", skill_safety: "Suivi des Patients",
                 skill_group3: "Stratégie & KAM", skill_crm: "Systèmes CRM", skill_plan: "Vision Métier", skill_risk: "Gestion des Risques",
                 section_projects: "Projets Data Science",
@@ -1248,14 +1340,20 @@
                 proj1_desc: "Système d'aide à la décision clinique (CDSS) et génération augmentée par récupération (RAG) dédié à la psychopharmacologie factuelle. Intègre 244 documents cliniques consolidés (Jufe, Stahl, CANMAT) pour les posologies, l'analyse des interactions enzymatiques du cytochrome P450 et les alertes de sécurité sous ancrage strict.",
                 proj2_title: "Gas-to-HeatPump Advisor — Modélisation Énergétique & ROI (Francfort)",
                 proj2_desc: "Application Streamlit interactive multilingue modélisant la consommation de gaz résidentiel à Francfort par régression linéaire physique basée sur les degrés-jours de chauffage (norme VDI 2067 et données Open-Meteo/DWD). Quantifie les bandes d'incertitude climatique (P10–P90) et compare le coût cumulé sur 15 ans entre chaudière gaz et système hybride (pompe à chaleur + gaz) selon les scénarios EU ETS-2.",
+                proj3_title: "Safe-AI — Moteur de Règles Pharmacologiques & API CDS Hooks",
+                proj3_desc: "Prototype de vérification de prescriptions sur données synthétiques : moteur déterministe SQLite pour les interactions médicamenteuses et contre-indications, API FastAPI compatible HL7 FHIR CDS Hooks, estimateur auxiliaire Random Forest et module exploratoire OpenFDA FAERS (PRR/ROR). Déployé sur Streamlit et Next.js sur Vercel.",
+                proj4_title: "CardioRisk Studio — Prédiction du Risque Cardiovasculaire (Framingham)",
+                proj4_desc: "Système de modélisation épidémiologique et de Machine Learning sur la cohorte longitudinale Framingham Heart Study (4 238 patients validés) pour prédire le risque coronarien à 10 ans. Intègre un pipeline Scikit-Learn sans fuite de données (imputation, winsorisation post-split et mise à l'échelle), une comparaison de modèles avec régression logistique calibrée (ROC-AUC 0,71 ; sensibilité 62,8 % ; Brier 0,118) et des Odds Ratios cliniques dans une application Streamlit multilingue en 7 modules.",
                 proj_demo: "Voir l'application",
+                proj_demo_streamlit: "App Streamlit",
+                proj_demo_vercel: "Site Vercel",
                 proj_link: "Voir le dépôt",
                 tag_safety: "Pharmacovigilance",
+                tag_epi: "Épidémiologie Clinique",
                 section_edu: "Éducation et Formation",
-                edu1_date: "2024 — En cours", edu1_title: "Licence en Data Science Appliquée",
                 edu_bootcamp_date: "Terminé · Avr 2026", edu_bootcamp_title: "Bootcamp Data & IA",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visiteuse Médicale Professionnelle – Gestion Commerciale et Marketing Pharmaceutique",
-                edu3_date: "2012 — 2017", edu3_title: "Études de médecine (en formation)", 
+                edu3_date: "2012 — 2017", edu3_title: "Études de médecine (Coursework)", 
                 section_lang: "Langues", lang_es: "Espagnol", lang_es_lvl: "Maternel", lang_en: "Anglais", lang_en_lvl: "Courant / Professionnel", lang_de: "Allemand", lang_de_lvl: "Basique (A1-A2)",
                 cert_view: "📄 Voir le certificat", cert_view_diploma: "📄 Voir le diplôme officiel",
                 footer_contact: "Contact & Liens", footer_copy: "Tous droits réservés."
@@ -1272,15 +1370,14 @@
                 metric_3: "Formazione continua in IA e Machine Learning", 
 
                 section_profile: "Profilo Professionale",
-                profile_desc: "Sono una Data Analyst con orientamento al settore Healthcare & Pharma. Utilizzo Python, SQL e fondamenti di Machine Learning, con competenze complementari in Power BI e Azure, per trasformare dati clinici e commerciali in decisioni concrete. Ho completato un Bootcamp in Data & AI (Upgrade hub). La mia precedente esperienza nel settore farmaceutico — gestione di un portafoglio di neurologi specializzati in Sclerosi Multipla, supporto personalizzato, follow-up e farmacovigilanza di 120 pazienti e utilizzo di sistemi CRM — mi offre esperienza nella gestione responsabile di dati sensibili, visione di business e comunicazione chiara con diversi team.",
+                profile_desc: "Sono una Data Analyst orientata al settore Healthcare & Pharma, focalizzata nel trasformare dati clinici e commerciali in decisioni concrete. Le mie competenze tecniche includono <strong>Python</strong> (Pandas, NumPy, Scikit-learn), <strong>SQL</strong>, analisi e modellazione dei dati, <strong>Machine Learning</strong>, IA applicata (<strong>RAG</strong> e <strong>NLP</strong>) e consumo di <strong>API</strong>, oltre al deploy di applicazioni interattive con <strong>Streamlit</strong> e <strong>Vercel</strong> (Next.js) e competenze complementari in <strong>Power BI</strong> e <strong>Azure</strong>. Integro questa base tecnica con competenze in <strong>farmacovigilanza</strong>, farmaci biologici, follow-up dei pazienti e gestione responsabile dei dati sensibili, insieme a visione aziendale, gestione del rischio, <strong>Key Account Management (KAM)</strong>, sistemi <strong>CRM</strong> e comunicazione efficace con team multidisciplinari.",
                 section_exp: "Esperienza Lavorativa",
                 exp_date_uoc: "2024 — Presente",
-                exp_title_uoc: "Formazione e Progetti in Data Science (Autodidatta)",
-                exp_subtitle_uoc: "Data Science Applicata",
-                exp_uoc_bullet1: "Ho completato una formazione strutturata in Python (pandas, programmazione orientata agli oggetti, controllo di flusso, gestione delle eccezioni) e controllo della versione con Git/GitHub.",
-                exp_uoc_bullet2: "Ho sviluppato una pipeline di ingestione e archiviazione (SQLite) di articoli scientifici PubMed sulle malattie cardiovascolari, con un assistente di query basato su RAG.",
-                exp_uoc_bullet3: "Ho costruito un modello di previsione del rischio cardiovascolare: pulizia dei dati, feature engineering e pipeline di preprocessing, comunicato in un'app interattiva e una presentazione con statistiche integrate.",
-                exp_uoc_bullet4: "Ho progettato e distribuito (Next.js, Vercel) un portale di progetti di dati e, come progetto di corso, il sito di un caso di studio che simulava la creazione di una startup di dati.",
+                exp_title_uoc: "Progetti Applicati di Data Science & IA Clinica",
+                exp_uoc_bullet1: "<strong>Sistemi RAG e IA Clinica:</strong> Ho sviluppato assistenti conversazionali RAG con grounding stretto — <em>Sofia</em> (244 documenti clinici di psicofarmacologia e interazioni CYP450) e pipeline di ingestione da PubMed/NCBI con archiviazione SQLite e indicizzazione semantica FAISS con citazioni verificabili (PMID).",
+                exp_uoc_bullet2: "<strong>Modellazione Predittiva ed Epidemiologia Clinica:</strong> Ho costruito una pipeline di Machine Learning in Scikit-Learn senza data leakage sulla coorte longitudinale Framingham (4.238 pazienti) per la previsione del rischio coronarico a 10 anni, includendo validazione fisiologica, feature engineering di biomarcatori, calibrazione probabilistica e Odds Ratio multivariati.",
+                exp_uoc_bullet3: "<strong>Motori Clinici, API e Farmacovigilanza:</strong> Ho progettato un prototipo per la verifica delle prescrizioni (<em>Safe-AI</em>) con motore deterministico SQLite per interazioni e controindicazioni, API FastAPI compatibile con HL7 FHIR CDS Hooks, stimatore ausiliario Random Forest e analisi esplorativa dei segnali OpenFDA FAERS (PRR/ROR).",
+                exp_uoc_bullet4: "<strong>Deploy End-to-End e Data Storytelling:</strong> Ho pubblicato applicazioni analitiche interattive multilingue su <strong>Streamlit</strong> e frontend web Next.js su <strong>Vercel</strong> — inclusa la modellazione energetica e ROI residenziale (VDI 2067, API Open-Meteo/DWD, scenari EU ETS-2) — applicando controllo di versione Git/GitHub e flussi riproducibili.",
                 exp_date_courses: "Feb 2023 — Lug 2023",
                 exp_title_courses: "Corsi",
                 exp_subtitle_courses: "FomentFormacio, Barcellona",
@@ -1295,7 +1392,7 @@
                 exp_bullet2: "<strong>Follow-up Personalizzato & Farmacovigilanza:</strong> Informatore medico scientifico specializzato in Sclerosi Multipla: ho offerto supporto personalizzato e follow-up continuo a 120 pazienti in trattamento con Blastoferon, raccogliendo e segnalando dati di sicurezza e aderenza per la farmacovigilanza.",
                 exp_bullet4: "<strong>Ottimizzazione delle Pratiche:</strong> Ho svolto formazione sull'uso del kit terapeutico e analizzato il feedback qualitativo di pazienti e specialisti per migliorare i protocolli di supporto.",
                 section_skills: "Competenze",
-                skill_group1: "Data Science & Analisi", skill_analysis: "Analisi e Modellazione Dati", skill_api: "Consumo di API",
+                skill_group1: "Data Science & Analisi", skill_analysis: "Analisi e Modellazione Dati", skill_deploy: "<strong>Streamlit & Vercel</strong> (Deploy di App)", skill_api: "Consumo di API",
                 skill_group2: "Settore Farmaceutico", skill_pharma: "Farmacovigilanza", skill_bio: "Farmaci Biologici", skill_safety: "Follow-up Pazienti",
                 skill_group3: "Strategie & KAM", skill_crm: "Sistemi CRM", skill_plan: "Visione Aziendale", skill_risk: "Gestione del Rischio",
                 section_projects: "Progetti Data Science",
@@ -1303,14 +1400,20 @@
                 proj1_desc: "Sistema di supporto alle decisioni cliniche (CDSS) e generazione aumentata da recupero (RAG) focalizzato sulla psicofarmacologia basata sulle evidenze. Integra 244 documenti clinici consolidati (Jufe, Stahl, CANMAT) per dosaggi, analisi delle interazioni enzimatiche del citocromo P450 e avvisi di sicurezza con grounding stretto.",
                 proj2_title: "Gas-to-HeatPump Advisor — Modellazione Energetica e ROI (Francoforte)",
                 proj2_desc: "Applicazione interattiva multilingue in Streamlit che modella il consumo residenziale di gas a Francoforte mediante regressione lineare fisica basata sui gradi-giorno di riscaldamento (standard VDI 2067 e dati Open-Meteo/DWD). Quantifica le fasce di incertezza climatica (P10–P90) e confronta il costo cumulato a 15 anni tra caldaia a gas e sistema ibrido (pompa di calore + gas) in scenari EU ETS-2.",
+                proj3_title: "Safe-AI — Motore di Regole Farmacologiche e API CDS Hooks",
+                proj3_desc: "Prototipo per la verifica delle prescrizioni su dati sintetici: motore deterministico SQLite per interazioni farmaco-farmaco e controindicazioni, API FastAPI compatibile con HL7 FHIR CDS Hooks, stimatore ausiliario Random Forest e modulo esplorativo OpenFDA FAERS (PRR/ROR). Distribuito su Streamlit e Next.js su Vercel.",
+                proj4_title: "CardioRisk Studio — Previsione del Rischio Cardiovascolare (Framingham)",
+                proj4_desc: "Sistema di modellazione epidemiologica e Machine Learning sulla coorte longitudinale Framingham Heart Study (4.238 pazienti validati) per prevedere il rischio coronarico a 10 anni. Implementa una pipeline Scikit-Learn senza data leakage (imputazione, winsorizzazione post-split e scaling), confronto modelli con Regressione Logistica calibrata (ROC-AUC 0,71; sensibilità 62,8%; Brier 0,118) e Odds Ratio clinici in un'app Streamlit multilingue a 7 moduli.",
                 proj_demo: "Vedi applicazione",
+                proj_demo_streamlit: "App Streamlit",
+                proj_demo_vercel: "Web Vercel",
                 proj_link: "Vedi repository",
                 tag_safety: "Farmacovigilanza",
+                tag_epi: "Epidemiologia Clinica",
                 section_edu: "Formazione",
-                edu1_date: "2024 — In corso", edu1_title: "Laurea in Applied Data Science",
                 edu_bootcamp_date: "Completato · Apr 2026", edu_bootcamp_title: "Bootcamp Data & AI",
                 edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Informatore Medico Scientifico Professionale – Gestione Commerciale e Marketing Farmaceutico",
-                edu3_date: "2012 — 2017", edu3_title: "Studi di Medicina (in formazione)", 
+                edu3_date: "2012 — 2017", edu3_title: "Studi di Medicina (Coursework)", 
                 section_lang: "Lingue", lang_es: "Spagnolo", lang_es_lvl: "Madrelingua", lang_en: "Inglese", lang_en_lvl: "Fluente / Professionale", lang_de: "Tedesco", lang_de_lvl: "Base (A1-A2)",
                 cert_view: "📄 Vedi certificato", cert_view_diploma: "📄 Vedi diploma ufficiale",
                 footer_contact: "Contatti e Link", footer_copy: "Tutti i diritti riservati."
