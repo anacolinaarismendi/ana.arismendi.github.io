@@ -492,6 +492,10 @@ html_content = """<!DOCTYPE html>
             letter-spacing: 1px;
         }
 
+        .timeline-content p {
+            color: var(--text-muted);
+        }
+
         .timeline-content ul {
             margin-left: 1.2rem;
             color: var(--text-muted);
@@ -1031,7 +1035,15 @@ html_content = """<!DOCTYPE html>
             <h2 class="section-title" data-i18n="section_edu">Educación y Formación</h2>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-date" data-i18n="edu_bootcamp_date">Finalizado · Abr 2026</div>
+                    <div class="timeline-date" data-i18n="edu_udemy_date">En curso</div>
+                    <div class="timeline-title" data-i18n="edu_udemy_title">Máster Completo Python de cero a experto</div>
+                    <div class="timeline-subtitle">Udemy</div>
+                    <div class="timeline-content">
+                        <p data-i18n="edu_udemy_desc">Formación práctica en Python, desde los fundamentos hasta temas avanzados, con aplicaciones en desarrollo de software, APIs, análisis de datos e inteligencia artificial.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date" data-i18n="edu_bootcamp_date">Finalizado · Oct 2026</div>
                     <div class="timeline-title" data-i18n="edu_bootcamp_title">Bootcamp en Data & IA</div>
                     <div class="timeline-subtitle">
                         <span>Upgrade hub</span>
@@ -1039,7 +1051,7 @@ html_content = """<!DOCTYPE html>
                     </div>
                 </div>
                 <div class="timeline-item">
-                    <div class="timeline-date" data-i18n="edu2_date">Mar 2017 — Nov 2017</div>
+                    <div class="timeline-date" data-i18n="edu2_date">Finalizado · Mar 2017 — Nov 2017</div>
                     <div class="timeline-title" data-i18n="edu2_title">Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico</div>
                     <div class="timeline-subtitle">
                         <span>Universidad Católica del Uruguay (UCU)</span>
@@ -1173,8 +1185,10 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Farmacovigilancia",
                 tag_epi: "Epidemiología Clínica",
                 section_edu: "Educación y Formación",
-                edu_bootcamp_date: "Finalizado · Abr 2026", edu_bootcamp_title: "Bootcamp en Data & IA",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico",
+                edu_udemy_date: "En curso", edu_udemy_title: "Máster Completo Python de cero a experto",
+                edu_udemy_desc: "Formación práctica en Python, desde los fundamentos hasta temas avanzados, con aplicaciones en desarrollo de software, APIs, análisis de datos e inteligencia artificial.",
+                edu_bootcamp_date: "Finalizado · Oct 2026", edu_bootcamp_title: "Bootcamp en Data & IA",
+                edu2_date: "Finalizado · Mar 2017 — Nov 2017", edu2_title: "Visitador Médico Profesional – Gestión Comercial y Marketing Farmacéutico",
                 edu3_date: "2012 — 2017", edu3_title: "Estudios de Medicina (Coursework)", 
                 section_lang: "Idiomas", lang_es: "Español", lang_es_lvl: "Nativo", lang_en: "Inglés", lang_en_lvl: "Fluido / Profesional", lang_de: "Alemán", lang_de_lvl: "Básico (A1-A2) en formación",
                 cert_view: "📄 Ver certificado", cert_view_diploma: "📄 Ver diploma oficial",
@@ -1233,8 +1247,10 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Pharmacovigilance",
                 tag_epi: "Clinical Epidemiology",
                 section_edu: "Education & Background",
-                edu_bootcamp_date: "Completed · Apr 2026", edu_bootcamp_title: "Data & AI Bootcamp",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Professional Medical Representative – Commercial Management & Pharma Marketing",
+                edu_udemy_date: "In progress", edu_udemy_title: "Complete Python Master: From Zero to Expert",
+                edu_udemy_desc: "Hands-on training in Python, from fundamentals to advanced topics, with applications in software development, APIs, data analysis, and artificial intelligence.",
+                edu_bootcamp_date: "Completed · Oct 2026", edu_bootcamp_title: "Data & AI Bootcamp",
+                edu2_date: "Completed · Mar 2017 — Nov 2017", edu2_title: "Professional Medical Representative – Commercial Management & Pharma Marketing",
                 edu3_date: "2012 — 2017", edu3_title: "Medical Studies (Coursework)", 
                 section_lang: "Languages", lang_es: "Spanish", lang_es_lvl: "Native", lang_en: "English", lang_en_lvl: "Fluent / Professional", lang_de: "German", lang_de_lvl: "Basic (A1-A2) in training",
                 cert_view: "📄 View certificate", cert_view_diploma: "📄 View official diploma",
@@ -1293,8 +1309,10 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Pharmakovigilanz",
                 tag_epi: "Klinische Epidemiologie",
                 section_edu: "Ausbildung",
-                edu_bootcamp_date: "Abgeschlossen · Apr 2026", edu_bootcamp_title: "Data & AI Bootcamp",
-                edu2_date: "Mär 2017 — Nov 2017", edu2_title: "Pharmareferentin – Handelsmanagement und Pharma-Marketing",
+                edu_udemy_date: "Laufend", edu_udemy_title: "Kompletter Python-Masterkurs: Von Grund auf zum Experten",
+                edu_udemy_desc: "Praxisnahe Python-Ausbildung von den Grundlagen bis zu fortgeschrittenen Themen mit Anwendungen in Softwareentwicklung, APIs, Datenanalyse und künstlicher Intelligenz.",
+                edu_bootcamp_date: "Abgeschlossen · Okt 2026", edu_bootcamp_title: "Data & AI Bootcamp",
+                edu2_date: "Abgeschlossen · Mär 2017 — Nov 2017", edu2_title: "Pharmareferentin – Handelsmanagement und Pharma-Marketing",
                 edu3_date: "2012 — 2017", edu3_title: "Medizinstudium (Coursework)", 
                 section_lang: "Sprachen", lang_es: "Spanisch", lang_es_lvl: "Muttersprache", lang_en: "Englisch", lang_en_lvl: "Fließend / Professionell", lang_de: "Deutsch", lang_de_lvl: "Grundkenntnisse (A1-A2)",
                 cert_view: "📄 Zertifikat anzeigen", cert_view_diploma: "📄 Offizielles Diplom anzeigen",
@@ -1353,8 +1371,10 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Pharmacovigilance",
                 tag_epi: "Épidémiologie Clinique",
                 section_edu: "Éducation et Formation",
-                edu_bootcamp_date: "Terminé · Avr 2026", edu_bootcamp_title: "Bootcamp Data & IA",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Visiteuse Médicale Professionnelle – Gestion Commerciale et Marketing Pharmaceutique",
+                edu_udemy_date: "En cours", edu_udemy_title: "Master Complet Python : de zéro à expert",
+                edu_udemy_desc: "Formation pratique en Python, des fondamentaux aux sujets avancés, avec des applications en développement logiciel, APIs, analyse de données et intelligence artificielle.",
+                edu_bootcamp_date: "Terminé · Oct 2026", edu_bootcamp_title: "Bootcamp Data & IA",
+                edu2_date: "Terminé · Mar 2017 — Nov 2017", edu2_title: "Visiteuse Médicale Professionnelle – Gestion Commerciale et Marketing Pharmaceutique",
                 edu3_date: "2012 — 2017", edu3_title: "Études de médecine (Coursework)", 
                 section_lang: "Langues", lang_es: "Espagnol", lang_es_lvl: "Maternel", lang_en: "Anglais", lang_en_lvl: "Courant / Professionnel", lang_de: "Allemand", lang_de_lvl: "Basique (A1-A2)",
                 cert_view: "📄 Voir le certificat", cert_view_diploma: "📄 Voir le diplôme officiel",
@@ -1413,8 +1433,10 @@ html_content = """<!DOCTYPE html>
                 tag_safety: "Farmacovigilanza",
                 tag_epi: "Epidemiologia Clinica",
                 section_edu: "Formazione",
-                edu_bootcamp_date: "Completato · Apr 2026", edu_bootcamp_title: "Bootcamp Data & AI",
-                edu2_date: "Mar 2017 — Nov 2017", edu2_title: "Informatore Medico Scientifico Professionale – Gestione Commerciale e Marketing Farmaceutico",
+                edu_udemy_date: "In corso", edu_udemy_title: "Master Completo Python: da zero a esperto",
+                edu_udemy_desc: "Formazione pratica in Python, dai fondamenti agli argomenti avanzati, con applicazioni nello sviluppo software, API, analisi dei dati e intelligenza artificiale.",
+                edu_bootcamp_date: "Completato · Ott 2026", edu_bootcamp_title: "Bootcamp Data & AI",
+                edu2_date: "Completato · Mar 2017 — Nov 2017", edu2_title: "Informatore Medico Scientifico Professionale – Gestione Commerciale e Marketing Farmaceutico",
                 edu3_date: "2012 — 2017", edu3_title: "Studi di Medicina (Coursework)", 
                 section_lang: "Lingue", lang_es: "Spagnolo", lang_es_lvl: "Madrelingua", lang_en: "Inglese", lang_en_lvl: "Fluente / Professionale", lang_de: "Tedesco", lang_de_lvl: "Base (A1-A2)",
                 cert_view: "📄 Vedi certificato", cert_view_diploma: "📄 Vedi diploma ufficiale",
