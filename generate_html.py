@@ -899,6 +899,7 @@ html_content = """<!DOCTYPE html>
                     <div class="timeline-subtitle">Laboratorios Pellier SRL</div>
                     <div class="timeline-content">
                         <ul>
+                            <li data-i18n="exp_bullet3"><strong>Licitación en Salud Pública:</strong> Contribuí a la obtención de la licitación de Blastoferon en Salud Pública, ampliando el acceso al tratamiento para Esclerosis Múltiple dentro del sistema público.</li>
                             <li data-i18n="exp_bullet2"><strong>Seguimiento Personalizado y Farmacovigilancia:</strong> Visitadora médica especializada en Esclerosis Múltiple: brindé trato personalizado y seguimiento continuo a 120 pacientes en tratamiento con Blastoferon, recopilando y reportando datos de seguridad y adherencia en farmacovigilancia.</li>
                             <li data-i18n="exp_bullet1"><strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de neurología, incluidos 3 especialistas en Esclerosis Múltiple, además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.</li>
                             <li data-i18n="exp_bullet4"><strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento.</li>
@@ -1164,6 +1165,7 @@ html_content = """<!DOCTYPE html>
                 exp_date: "Ene 2015 — Oct 2017", exp_title: "Visitadora Médica & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Gestión de Cuentas Clave (KAM) y CRM:</strong> Gestioné una cartera de neurología, incluidos 3 especialistas en Esclerosis Múltiple, además de cuentas en Pediatría y Cirugía Plástica, utilizando sistemas CRM para estructurar interacciones médicas y optimizar la prospección.",
                 exp_bullet2: "<strong>Seguimiento Personalizado y Farmacovigilancia:</strong> Visitadora médica especializada en Esclerosis Múltiple: brindé trato personalizado y seguimiento continuo a 120 pacientes en tratamiento con Blastoferon, recopilando y reportando datos de seguridad y adherencia en farmacovigilancia.",
+                exp_bullet3: "<strong>Licitación en Salud Pública:</strong> Contribuí a la obtención de la licitación de Blastoferon en Salud Pública, ampliando el acceso al tratamiento para Esclerosis Múltiple dentro del sistema público.",
                 exp_bullet4: "<strong>Optimización de Prácticas:</strong> Impartí formación en el uso del kit de medicación y analicé el feedback cualitativo de pacientes y especialistas para mejorar los protocolos de acompañamiento.",
                 section_skills: "Habilidades por Dominio",
                 skill_group1: "Ciencia de Datos & Análisis", skill_analysis: "Análisis y Modelado de Datos", skill_deploy: "<strong>Streamlit & Vercel</strong> (Despliegue de Apps)", skill_api: "Consumo de APIs",
@@ -1226,6 +1228,7 @@ html_content = """<!DOCTYPE html>
                 exp_date: "Jan 2015 — Oct 2017", exp_title: "Medical Representative & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Managed a neurology portfolio, including 3 Multiple Sclerosis specialists, alongside Pediatrics and Plastic Surgery accounts, leveraging CRM systems to structure medical interactions and optimize prospecting.",
                 exp_bullet2: "<strong>Personalized Follow-up & Pharmacovigilance:</strong> Medical representative specialized in Multiple Sclerosis: provided personalized care and ongoing follow-up to 120 patients treated with Blastoferon, collecting and reporting safety and adherence data for pharmacovigilance.",
+                exp_bullet3: "<strong>Public Health Tender & Account Growth:</strong> Contributed to winning the public-health procurement tender for Blastoferon, expanding access to Multiple Sclerosis treatment within the public healthcare system.",
                 exp_bullet4: "<strong>Care Practice Optimization:</strong> Delivered medication kit training and analyzed qualitative feedback from patients and specialists to improve patient support protocols.",
                 section_skills: "Domain Skills",
                 skill_group1: "Data Science & Analysis", skill_analysis: "Data Analysis & Modeling", skill_deploy: "<strong>Streamlit & Vercel</strong> (App Deployment)", skill_api: "API Consumption",
@@ -1288,6 +1291,7 @@ html_content = """<!DOCTYPE html>
                 exp_date: "Jan 2015 — Okt 2017", exp_title: "Pharmareferentin & Key Account Managerin (KAM)",
                 exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Betreute ein Neurologie-Portfolio, darunter 3 Spezialisten für Multiple Sklerose, sowie Accounts in Pädiatrie und plastischer Chirurgie und nutzte CRM-Systeme zur Strukturierung medizinischer Kontakte und Optimierung der Akquise.",
                 exp_bullet2: "<strong>Persönliche Patientenbegleitung & Pharmakovigilanz:</strong> Pharmareferentin spezialisiert auf Multiple Sklerose: bot persönliche Betreuung und laufendes Follow-up für 120 Patienten unter Blastoferon-Therapie und dokumentierte Sicherheits- und Adhärenzdaten für die Pharmakovigilanz.",
+                exp_bullet3: "<strong>Öffentliche Ausschreibung im Gesundheitswesen:</strong> Trug zum Gewinn der öffentlichen Ausschreibung für Blastoferon im öffentlichen Gesundheitswesen bei und erweiterte damit den Zugang zur Multiple-Sklerose-Therapie.",
                 exp_bullet4: "<strong>Praxisoptimierung:</strong> Führte Schulungen zur Anwendung des Medikamenten-Kits durch und analysierte qualitatives Feedback von Patienten und Fachärzten zur Verbesserung der Betreuungsprotokolle.",
                 section_skills: "Fähigkeiten",
                 skill_group1: "Data Science & Analyse", skill_analysis: "Datenanalyse & Modellierung", skill_deploy: "<strong>Streamlit & Vercel</strong> (App-Deployment)", skill_api: "API-Nutzung",
@@ -1350,6 +1354,7 @@ html_content = """<!DOCTYPE html>
                 exp_date: "Jan 2015 — Oct 2017", exp_title: "Visiteuse Médicale & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Gestion des Comptes Clés (KAM) & CRM :</strong> J'ai géré un portefeuille en neurologie, incluant 3 spécialistes de la sclérose en plaques, ainsi que des comptes en Pédiatrie et Chirurgie Plastique, en utilisant le CRM pour structurer les interactions médicales et optimiser la prospection.",
                 exp_bullet2: "<strong>Suivi Personnalisé & Pharmacovigilance :</strong> Visiteuse médicale spécialisée en sclérose en plaques : j'ai assuré un accompagnement personnalisé et un suivi continu de 120 patients sous Blastoferon, en collectant et déclarant les données de sécurité et d'observance en pharmacovigilance.",
+                exp_bullet3: "<strong>Appel d'Offres en Santé Publique :</strong> J'ai contribué à l'obtention de l'appel d'offres public pour le Blastoferon, élargissant l'accès au traitement de la sclérose en plaques au sein du système de santé publique.",
                 exp_bullet4: "<strong>Optimisation des Pratiques :</strong> J'ai formé les patients à l'utilisation du kit de traitement et analysé les retours qualitatifs des patients et spécialistes afin d'améliorer les protocoles d'accompagnement.",
                 section_skills: "Compétences par Domaine",
                 skill_group1: "Data Science & Analyse", skill_analysis: "Analyse et Modélisation de Données", skill_deploy: "<strong>Streamlit & Vercel</strong> (Déploiement d'Apps)", skill_api: "Consommation d'APIs",
@@ -1412,6 +1417,7 @@ html_content = """<!DOCTYPE html>
                 exp_date: "Gen 2015 — Ott 2017", exp_title: "Informatore Medico Scientifico & Key Account Manager (KAM)",
                 exp_bullet1: "<strong>Key Account Management (KAM) & CRM:</strong> Ho gestito un portafoglio di neurologia, inclusi 3 specialisti in Sclerosi Multipla, oltre a conti in Pediatria e Chirurgia Plastica, utilizzando sistemi CRM per strutturare le interazioni mediche e ottimizzare la prospezione.",
                 exp_bullet2: "<strong>Follow-up Personalizzato & Farmacovigilanza:</strong> Informatore medico scientifico specializzato in Sclerosi Multipla: ho offerto supporto personalizzato e follow-up continuo a 120 pazienti in trattamento con Blastoferon, raccogliendo e segnalando dati di sicurezza e aderenza per la farmacovigilanza.",
+                exp_bullet3: "<strong>Gara d'Appalto nella Sanità Pubblica:</strong> Ho contribuito all'aggiudicazione della gara pubblica per Blastoferon nella sanità pubblica, ampliando l'accesso al trattamento per la Sclerosi Multipla nel sistema sanitario pubblico.",
                 exp_bullet4: "<strong>Ottimizzazione delle Pratiche:</strong> Ho svolto formazione sull'uso del kit terapeutico e analizzato il feedback qualitativo di pazienti e specialisti per migliorare i protocolli di supporto.",
                 section_skills: "Competenze",
                 skill_group1: "Data Science & Analisi", skill_analysis: "Analisi e Modellazione Dati", skill_deploy: "<strong>Streamlit & Vercel</strong> (Deploy di App)", skill_api: "Consumo di API",
