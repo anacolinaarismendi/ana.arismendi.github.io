@@ -881,7 +881,7 @@ html_content = """<!DOCTYPE html>
 
                 <!-- Academia -->
                 <div class="timeline-item">
-                    <div class="timeline-date" data-i18n="exp_date_aula">Feb 2019 — Nov 2022</div>
+                    <div class="timeline-date" data-i18n="exp_date_aula">2020 — 2023</div>
                     <div class="timeline-title" data-i18n="exp_title_aula">Docente de Ciencias</div>
                     <div class="timeline-subtitle">Academia, Sevilla</div>
                     <div class="timeline-content">
@@ -1159,7 +1159,7 @@ html_content = """<!DOCTYPE html>
                 exp_courses_bullet1: "Marketing Digital, SEO, SEM y Analítica Web.",
                 exp_courses_bullet2: "Google Analytics y Google Metatags.",
                 exp_courses_bullet3: "Marketing Digital.",
-                exp_date_aula: "Feb 2019 — Nov 2022", exp_title_aula: "Docente de Ciencias",
+                exp_date_aula: "2020 — 2023", exp_title_aula: "Docente de Ciencias",
                 exp_aula_bullet1: "<strong>Comunicación de Datos Complejos:</strong> Traduje conceptos científicos complejos a un lenguaje accesible, habilidad esencial para el data storytelling y la presentación de insights a stakeholders de negocio.",
                 exp_aula_bullet2: "<strong>Seguimiento de Rendimiento:</strong> Analicé y evalué métricas de progreso de los estudiantes para iterar y optimizar las metodologías de enseñanza, mejorando los resultados académicos.",
                 exp_date: "Ene 2015 — Oct 2017", exp_title: "Visitadora Médica & Key Account Manager (KAM)",
@@ -1222,7 +1222,7 @@ html_content = """<!DOCTYPE html>
                 exp_courses_bullet1: "Digital Marketing, SEO, SEM and Web Analytics.",
                 exp_courses_bullet2: "Google Analytics and Google Metatags.",
                 exp_courses_bullet3: "Digital Marketing.",
-                exp_date_aula: "Feb 2019 — Nov 2022", exp_title_aula: "Science Teacher",
+                exp_date_aula: "2020 — 2023", exp_title_aula: "Science Teacher",
                 exp_aula_bullet1: "<strong>Complex Data Communication:</strong> Translated complex scientific concepts into accessible language, an essential skill for data storytelling and presenting insights to business stakeholders.",
                 exp_aula_bullet2: "<strong>Performance Tracking:</strong> Analyzed and evaluated student progress metrics to iterate and optimize teaching methodologies, improving academic results.",
                 exp_date: "Jan 2015 — Oct 2017", exp_title: "Medical Representative & Key Account Manager (KAM)",
@@ -1285,7 +1285,7 @@ html_content = """<!DOCTYPE html>
                 exp_courses_bullet1: "Digitales Marketing, SEO, SEM und Webanalyse.",
                 exp_courses_bullet2: "Google Analytics und Google Metatags.",
                 exp_courses_bullet3: "Digitales Marketing.",
-                exp_date_aula: "Feb 2019 — Nov 2022", exp_title_aula: "Naturwissenschaftslehrerin",
+                exp_date_aula: "2020 — 2023", exp_title_aula: "Naturwissenschaftslehrerin",
                 exp_aula_bullet1: "<strong>Kommunikation komplexer Daten:</strong> Übersetzte komplexe wissenschaftliche Konzepte in eine verständliche Sprache – eine wesentliche Fähigkeit für Data Storytelling und die Präsentation von Insights vor Business-Stakeholdern.",
                 exp_aula_bullet2: "<strong>Leistungsverfolgung:</strong> Analysierte und bewertete Fortschrittsmetriken der Studierenden, um Lehrmethoden zu iterieren und zu optimieren und so die akademischen Ergebnisse zu verbessern.",
                 exp_date: "Jan 2015 — Okt 2017", exp_title: "Pharmareferentin & Key Account Managerin (KAM)",
@@ -1348,7 +1348,7 @@ html_content = """<!DOCTYPE html>
                 exp_courses_bullet1: "Marketing Digital, SEO, SEM et Web Analytics.",
                 exp_courses_bullet2: "Google Analytics et Google Metatags.",
                 exp_courses_bullet3: "Marketing Digital.",
-                exp_date_aula: "Fév 2019 — Nov 2022", exp_title_aula: "Professeure de Sciences",
+                exp_date_aula: "2020 — 2023", exp_title_aula: "Professeure de Sciences",
                 exp_aula_bullet1: "<strong>Communication de Données Complexes :</strong> J'ai traduit des concepts scientifiques complexes dans un langage accessible, compétence essentielle pour le data storytelling et la présentation d'insights aux parties prenantes.",
                 exp_aula_bullet2: "<strong>Suivi des Performances :</strong> J'ai analysé et évalué les métriques de progression des étudiants pour itérer et optimiser les méthodologies d'enseignement, améliorant les résultats académiques.",
                 exp_date: "Jan 2015 — Oct 2017", exp_title: "Visiteuse Médicale & Key Account Manager (KAM)",
@@ -1411,7 +1411,7 @@ html_content = """<!DOCTYPE html>
                 exp_courses_bullet1: "Marketing Digitale, SEO, SEM e Web Analytics.",
                 exp_courses_bullet2: "Google Analytics e Google Metatags.",
                 exp_courses_bullet3: "Marketing Digitale.",
-                exp_date_aula: "Feb 2019 — Nov 2022", exp_title_aula: "Insegnante di Scienze",
+                exp_date_aula: "2020 — 2023", exp_title_aula: "Insegnante di Scienze",
                 exp_aula_bullet1: "<strong>Comunicazione di Dati Complessi:</strong> Ho tradotto concetti scientifici complessi in un linguaggio accessibile, competenza essenziale per il data storytelling e la presentazione di insight agli stakeholder aziendali.",
                 exp_aula_bullet2: "<strong>Monitoraggio delle Prestazioni:</strong> Ho analizzato e valutato le metriche di progresso degli studenti per iterare e ottimizzare le metodologie di insegnamento, migliorando i risultati accademici.",
                 exp_date: "Gen 2015 — Ott 2017", exp_title: "Informatore Medico Scientifico & Key Account Manager (KAM)",
