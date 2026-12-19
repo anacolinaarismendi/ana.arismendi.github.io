@@ -316,20 +316,6 @@
             letter-spacing: 0.5px;
         }
 
-        .btn-primary {
-            background-color: var(--btn-accent);
-            color: white;
-            border: 2px solid var(--btn-accent);
-            box-shadow: 0 6px 18px rgba(178, 55, 94, 0.35);
-        }
-
-        .btn-primary:hover {
-            background-color: var(--btn-accent-hover);
-            border-color: var(--btn-accent-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 22px rgba(140, 42, 73, 0.45);
-        }
-
         .btn-secondary {
             background-color: transparent;
             color: white;
@@ -821,7 +807,6 @@
         </div>
 
         <div class="actions">
-            <a href="CV_Ana_Colina_Arismendi.pdf" download="CV_Ana_Colina_Arismendi.pdf" class="btn btn-primary">📄 <span data-i18n="btn_cv">Descargar CV (PDF)</span></a>
             <a href="#contact" class="btn btn-secondary" data-i18n="btn_contact">Contactar</a>
         </div>
     </header>
@@ -1106,9 +1091,6 @@
     <footer id="contact">
         <h2 style="margin-bottom: 2rem; font-family: Georgia, serif; font-weight: normal;" data-i18n="footer_contact">Contacto y Enlaces</h2>
         <div class="contact-links">
-            <a href="CV_Ana_Colina_Arismendi.pdf" download="CV_Ana_Colina_Arismendi.pdf" class="contact-btn">
-                📄 <span data-i18n="btn_cv">Descargar CV (PDF)</span>
-            </a>
             <a href="mailto:acolinaarismendi@gmail.com" class="contact-btn">
                 ✉️ acolinaarismendi@gmail.com
             </a>
@@ -1121,6 +1103,9 @@
             <div class="contact-btn" style="cursor: default;">
                 📍 Frankfurt am Main, Germany
             </div>
+            <a href="CV_Ana_Colina_Arismendi.pdf" download="CV_Ana_Colina_Arismendi.pdf" class="contact-btn">
+                📄 <span data-i18n="btn_cv">Descargar CV (PDF)</span>
+            </a>
         </div>
         <div class="copyright">
             © <span id="current-year"></span> Ana Colina Arismendi. <span data-i18n="footer_copy">Todos los derechos reservados.</span>
